@@ -1,0 +1,347 @@
+table_name,column_name,duckdb_type,semantic_category,total_rows,non_null_count,missing_pct,distinct_non_null_count,is_constant,min_value,max_value,negative_count,zero_count,sentinel_365243_count,xna_xap_or_empty_count,categorical_unique_or_top_values,potential_parsing_or_quality_flag
+application_test.csv,SK_ID_CURR,BIGINT,Identifier (Key),48744,48744,0.0,48744,False,100001,456250,0,0,,,,No issues flagged
+application_test.csv,NAME_CONTRACT_TYPE,VARCHAR,Categorical / Text,48744,48744,0.0,2,False,,,,,,0,"Cash loans (48,305); Revolving loans (439)",No issues flagged
+application_test.csv,CODE_GENDER,VARCHAR,Categorical / Text,48744,48744,0.0,2,False,,,,,,0,"F (32,678); M (16,066)",No issues flagged
+application_test.csv,FLAG_OWN_CAR,VARCHAR,Binary / Indicator Flag,48744,48744,0.0,2,False,,,,,,0,"N (32,311); Y (16,433)",No issues flagged
+application_test.csv,FLAG_OWN_REALTY,VARCHAR,Binary / Indicator Flag,48744,48744,0.0,2,False,,,,,,0,"Y (33,658); N (15,086)",No issues flagged
+application_test.csv,CNT_CHILDREN,BIGINT,Numeric,48744,48744,0.0,11,False,0,20,0,34685,0,,,No issues flagged
+application_test.csv,AMT_INCOME_TOTAL,DOUBLE,Numeric,48744,48744,0.0,606,False,26941.5,4410000.0,0,0,0,,,No issues flagged
+application_test.csv,AMT_CREDIT,DOUBLE,Numeric,48744,48744,0.0,2937,False,45000.0,2245500.0,0,0,0,,,No issues flagged
+application_test.csv,AMT_ANNUITY,DOUBLE,Numeric,48744,48720,0.0492,7491,False,2295.0,180576.0,0,0,0,,,No issues flagged
+application_test.csv,AMT_GOODS_PRICE,DOUBLE,Numeric,48744,48744,0.0,677,False,45000.0,2245500.0,0,0,0,,,No issues flagged
+application_test.csv,NAME_TYPE_SUITE,VARCHAR,Categorical / Text,48744,47833,1.8689,7,False,,,,,,0,"Unaccompanied (39,727); Family (5,881); Spouse, partner (1,448); Children (408); Other_B (211); Other_A (109); Group of people (49)",No issues flagged
+application_test.csv,NAME_INCOME_TYPE,VARCHAR,Categorical / Text,48744,48744,0.0,7,False,,,,,,0,"Working (24,533); Commercial associate (11,402); Pensioner (9,273); State servant (3,532); Student (2); Businessman (1); Unemployed (1)",No issues flagged
+application_test.csv,NAME_EDUCATION_TYPE,VARCHAR,Categorical / Text,48744,48744,0.0,5,False,,,,,,0,"Secondary / secondary special (33,988); Higher education (12,516); Incomplete higher (1,724); Lower secondary (475); Academic degree (41)",No issues flagged
+application_test.csv,NAME_FAMILY_STATUS,VARCHAR,Categorical / Text,48744,48744,0.0,5,False,,,,,,0,"Married (32,283); Single / not married (7,036); Civil marriage (4,261); Separated (2,955); Widow (2,209)",No issues flagged
+application_test.csv,NAME_HOUSING_TYPE,VARCHAR,Categorical / Text,48744,48744,0.0,6,False,,,,,,0,"House / apartment (43,645); With parents (2,234); Municipal apartment (1,617); Rented apartment (718); Office apartment (407); Co-op apartment (123)",No issues flagged
+application_test.csv,REGION_POPULATION_RELATIVE,DOUBLE,Numeric,48744,48744,0.0,81,False,0.00025299999999999997,0.072508,0,0,0,,,No issues flagged
+application_test.csv,DAYS_BIRTH,BIGINT,Relative Time Offset,48744,48744,0.0,15477,False,-25195,-7338,48744,0,0,,,Relative day/month offset (not calendar date)
+application_test.csv,DAYS_EMPLOYED,BIGINT,Relative Time Offset,48744,48744,0.0,7863,False,-17463,365243,39470,0,9274,,,"Contains 365243 sentinel (9,274 rows); Relative day/month offset (not calendar date)"
+application_test.csv,DAYS_REGISTRATION,DOUBLE,Relative Time Offset,48744,48744,0.0,12618,False,-23722.0,0.0,48731,13,0,,,Relative day/month offset (not calendar date)
+application_test.csv,DAYS_ID_PUBLISH,BIGINT,Relative Time Offset,48744,48744,0.0,5880,False,-6348,0,48739,5,0,,,Relative day/month offset (not calendar date)
+application_test.csv,OWN_CAR_AGE,DOUBLE,Numeric,48744,16432,66.2892,52,False,0.0,74.0,0,118,0,,,High missingness (>=50%)
+application_test.csv,FLAG_MOBIL,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,1,0,,"1 (48,743); 0 (1)",No issues flagged
+application_test.csv,FLAG_EMP_PHONE,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,9275,0,,"1 (39,469); 0 (9,275)",No issues flagged
+application_test.csv,FLAG_WORK_PHONE,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,38766,0,,"0 (38,766); 1 (9,978)",No issues flagged
+application_test.csv,FLAG_CONT_MOBILE,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,78,0,,"1 (48,666); 0 (78)",No issues flagged
+application_test.csv,FLAG_PHONE,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,35918,0,,"0 (35,918); 1 (12,826)",No issues flagged
+application_test.csv,FLAG_EMAIL,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,40816,0,,"0 (40,816); 1 (7,928)",No issues flagged
+application_test.csv,OCCUPATION_TYPE,VARCHAR,Categorical / Text,48744,33139,32.0142,18,False,,,,,,0,"Laborers (8,655); Sales staff (5,072); Core staff (4,361); Managers (3,574); Drivers (2,773); High skill tech staff (1,854); Accountants (1,628); Medicine staff (1,316); Security staff (915); Cooking staff (894); Cleaning staff (656); Private service staff (455); Low-skill Laborers (272); Secretaries (213); Waiters/barmen staff (178); Realty agents (138); HR staff (104); IT staff (81)",No issues flagged
+application_test.csv,CNT_FAM_MEMBERS,DOUBLE,Numeric,48744,48744,0.0,12,False,1.0,21.0,0,0,0,,,No issues flagged
+application_test.csv,REGION_RATING_CLIENT,BIGINT,Numeric,48744,48744,0.0,3,False,1,3,0,0,0,,,No issues flagged
+application_test.csv,REGION_RATING_CLIENT_W_CITY,BIGINT,Numeric,48744,48744,0.0,4,False,-1,3,1,0,0,,,No issues flagged
+application_test.csv,WEEKDAY_APPR_PROCESS_START,VARCHAR,Categorical / Text,48744,48744,0.0,7,False,,,,,,0,"TUESDAY (9,751); WEDNESDAY (8,457); THURSDAY (8,418); MONDAY (8,406); FRIDAY (7,250); SATURDAY (4,603); SUNDAY (1,859)",No issues flagged
+application_test.csv,HOUR_APPR_PROCESS_START,BIGINT,Numeric,48744,48744,0.0,24,False,0,23,0,8,0,,,No issues flagged
+application_test.csv,REG_REGION_NOT_LIVE_REGION,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,47826,0,,,No issues flagged
+application_test.csv,REG_REGION_NOT_WORK_REGION,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,46055,0,,,No issues flagged
+application_test.csv,LIVE_REGION_NOT_WORK_REGION,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,46695,0,,,No issues flagged
+application_test.csv,REG_CITY_NOT_LIVE_CITY,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,44968,0,,,No issues flagged
+application_test.csv,REG_CITY_NOT_WORK_CITY,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,37793,0,,,No issues flagged
+application_test.csv,LIVE_CITY_NOT_WORK_CITY,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,40252,0,,,No issues flagged
+application_test.csv,ORGANIZATION_TYPE,VARCHAR,Categorical / Text,48744,48744,0.0,58,False,,,,,,9274,"Business Entity Type 3 (10,840); XNA (9,274); Self-employed (5,920); Other (2,707); Medicine (1,716); Government (1,508); Business Entity Type 2 (1,479); Trade: type 7 (1,303); School (1,287); Construction (1,039)","Contains XNA/XAP placeholder (9,274 rows)"
+application_test.csv,EXT_SOURCE_1,DOUBLE,Numeric,48744,28212,42.1221,27207,False,0.013457910498691777,0.9391445326561508,0,0,0,,,No issues flagged
+application_test.csv,EXT_SOURCE_2,DOUBLE,Numeric,48744,48736,0.0164,38885,False,8.09785587553435e-06,0.8549996664047012,0,0,0,,,No issues flagged
+application_test.csv,EXT_SOURCE_3,DOUBLE,Numeric,48744,40076,17.7827,702,False,0.0005272652387098817,0.8825303127941461,0,0,0,,,No issues flagged
+application_test.csv,APARTMENTS_AVG,DOUBLE,Numeric,48744,24857,49.005,1543,False,0.0,1.0,0,121,0,,,No issues flagged
+application_test.csv,BASEMENTAREA_AVG,DOUBLE,Numeric,48744,21103,56.7065,2816,False,0.0,1.0,0,2241,0,,,High missingness (>=50%)
+application_test.csv,YEARS_BEGINEXPLUATATION_AVG,DOUBLE,Numeric,48744,25888,46.8899,175,False,0.0,1.0,0,58,0,,,No issues flagged
+application_test.csv,YEARS_BUILD_AVG,DOUBLE,Numeric,48744,16926,65.2757,130,False,0.0,1.0,0,18,0,,,High missingness (>=50%)
+application_test.csv,COMMONAREA_AVG,DOUBLE,Numeric,48744,15249,68.7161,2042,False,0.0,1.0,0,1373,0,,,High missingness (>=50%)
+application_test.csv,ELEVATORS_AVG,DOUBLE,Numeric,48744,23555,51.6761,181,False,0.0,1.0,0,13467,0,,,High missingness (>=50%)
+application_test.csv,ENTRANCES_AVG,DOUBLE,Numeric,48744,25165,48.3731,200,False,0.0,1.0,0,38,0,,,No issues flagged
+application_test.csv,FLOORSMAX_AVG,DOUBLE,Numeric,48744,25423,47.8438,252,False,0.0,1.0,0,417,0,,,No issues flagged
+application_test.csv,FLOORSMIN_AVG,DOUBLE,Numeric,48744,16278,66.6051,198,False,0.0,1.0,0,391,0,,,High missingness (>=50%)
+application_test.csv,LANDAREA_AVG,DOUBLE,Numeric,48744,20490,57.9641,2540,False,0.0,1.0,0,2656,0,,,High missingness (>=50%)
+application_test.csv,LIVINGAPARTMENTS_AVG,DOUBLE,Numeric,48744,15964,67.2493,1211,False,0.0,1.0,0,46,0,,,High missingness (>=50%)
+application_test.csv,LIVINGAREA_AVG,DOUBLE,Numeric,48744,25192,48.3177,3848,False,0.0,1.0,0,46,0,,,No issues flagged
+application_test.csv,NONLIVINGAPARTMENTS_AVG,DOUBLE,Numeric,48744,15397,68.4125,241,False,0.0,1.0,0,8815,0,,,High missingness (>=50%)
+application_test.csv,NONLIVINGAREA_AVG,DOUBLE,Numeric,48744,22660,53.5122,2026,False,0.0,1.0,0,9469,0,,,High missingness (>=50%)
+application_test.csv,APARTMENTS_MODE,DOUBLE,Numeric,48744,24857,49.005,636,False,0.0,1.0,0,148,0,,,No issues flagged
+application_test.csv,BASEMENTAREA_MODE,DOUBLE,Numeric,48744,21103,56.7065,2835,False,0.0,1.0,0,2558,0,,,High missingness (>=50%)
+application_test.csv,YEARS_BEGINEXPLUATATION_MODE,DOUBLE,Numeric,48744,25888,46.8899,160,False,0.0,1.0,0,76,0,,,No issues flagged
+application_test.csv,YEARS_BUILD_MODE,DOUBLE,Numeric,48744,16926,65.2757,132,False,0.0,1.0,0,17,0,,,High missingness (>=50%)
+application_test.csv,COMMONAREA_MODE,DOUBLE,Numeric,48744,15249,68.7161,2001,False,0.0,1.0,0,1604,0,,,High missingness (>=50%)
+application_test.csv,ELEVATORS_MODE,DOUBLE,Numeric,48744,23555,51.6761,26,False,0.0,1.0,0,14170,0,,,High missingness (>=50%)
+application_test.csv,ENTRANCES_MODE,DOUBLE,Numeric,48744,25165,48.3731,30,False,0.0,1.0,0,54,0,,,No issues flagged
+application_test.csv,FLOORSMAX_MODE,DOUBLE,Numeric,48744,25423,47.8438,25,False,0.0,1.0,0,511,0,,,No issues flagged
+application_test.csv,FLOORSMIN_MODE,DOUBLE,Numeric,48744,16278,66.6051,25,False,0.0,1.0,0,431,0,,,High missingness (>=50%)
+application_test.csv,LANDAREA_MODE,DOUBLE,Numeric,48744,20490,57.9641,2560,False,0.0,1.0,0,2971,0,,,High missingness (>=50%)
+application_test.csv,LIVINGAPARTMENTS_MODE,DOUBLE,Numeric,48744,15964,67.2493,602,False,0.0,1.0,0,66,0,,,High missingness (>=50%)
+application_test.csv,LIVINGAREA_MODE,DOUBLE,Numeric,48744,25192,48.3177,3842,False,0.0,1.0,0,69,0,,,No issues flagged
+application_test.csv,NONLIVINGAPARTMENTS_MODE,DOUBLE,Numeric,48744,15397,68.4125,106,False,0.0,1.0,0,9638,0,,,High missingness (>=50%)
+application_test.csv,NONLIVINGAREA_MODE,DOUBLE,Numeric,48744,22660,53.5122,2025,False,0.0,1.0,0,10922,0,,,High missingness (>=50%)
+application_test.csv,APARTMENTS_MEDI,DOUBLE,Numeric,48744,24857,49.005,918,False,0.0,1.0,0,123,0,,,No issues flagged
+application_test.csv,BASEMENTAREA_MEDI,DOUBLE,Numeric,48744,21103,56.7065,2805,False,0.0,1.0,0,2279,0,,,High missingness (>=50%)
+application_test.csv,YEARS_BEGINEXPLUATATION_MEDI,DOUBLE,Numeric,48744,25888,46.8899,169,False,0.0,1.0,0,61,0,,,No issues flagged
+application_test.csv,YEARS_BUILD_MEDI,DOUBLE,Numeric,48744,16926,65.2757,129,False,0.0,1.0,0,19,0,,,High missingness (>=50%)
+application_test.csv,COMMONAREA_MEDI,DOUBLE,Numeric,48744,15249,68.7161,2034,False,0.0,1.0,0,1425,0,,,High missingness (>=50%)
+application_test.csv,ELEVATORS_MEDI,DOUBLE,Numeric,48744,23555,51.6761,43,False,0.0,1.0,0,13738,0,,,High missingness (>=50%)
+application_test.csv,ENTRANCES_MEDI,DOUBLE,Numeric,48744,25165,48.3731,43,False,0.0,1.0,0,38,0,,,No issues flagged
+application_test.csv,FLOORSMAX_MEDI,DOUBLE,Numeric,48744,25423,47.8438,47,False,0.0,1.0,0,425,0,,,No issues flagged
+application_test.csv,FLOORSMIN_MEDI,DOUBLE,Numeric,48744,16278,66.6051,44,False,0.0,1.0,0,397,0,,,High missingness (>=50%)
+application_test.csv,LANDAREA_MEDI,DOUBLE,Numeric,48744,20490,57.9641,2562,False,0.0,1.0,0,2708,0,,,High missingness (>=50%)
+application_test.csv,LIVINGAPARTMENTS_MEDI,DOUBLE,Numeric,48744,15964,67.2493,843,False,0.0,1.0,0,47,0,,,High missingness (>=50%)
+application_test.csv,LIVINGAREA_MEDI,DOUBLE,Numeric,48744,25192,48.3177,3885,False,0.0,1.0,0,49,0,,,No issues flagged
+application_test.csv,NONLIVINGAPARTMENTS_MEDI,DOUBLE,Numeric,48744,15397,68.4125,134,False,0.0,1.0,0,9117,0,,,High missingness (>=50%)
+application_test.csv,NONLIVINGAREA_MEDI,DOUBLE,Numeric,48744,22660,53.5122,2030,False,0.0,1.0,0,9867,0,,,High missingness (>=50%)
+application_test.csv,FONDKAPREMONT_MODE,VARCHAR,Categorical / Text,48744,15947,67.2842,4,False,,,,,,0,"reg oper account (12,124); reg oper spec account (1,990); org spec account (920); not specified (913)",High missingness (>=50%)
+application_test.csv,HOUSETYPE_MODE,VARCHAR,Categorical / Text,48744,25125,48.4552,3,False,,,,,,0,"block of flats (24,659); specific housing (262); terraced house (204)",No issues flagged
+application_test.csv,TOTALAREA_MODE,DOUBLE,Numeric,48744,26120,46.4139,3820,False,0.0,1.0,0,73,0,,,No issues flagged
+application_test.csv,WALLSMATERIAL_MODE,VARCHAR,Categorical / Text,48744,24851,49.0173,7,False,,,,,,0,"Panel (11,269); Stone, brick (10,434); Block (1,428); Wooden (794); Mixed (353); Monolithic (289); Others (284)",No issues flagged
+application_test.csv,EMERGENCYSTATE_MODE,BOOLEAN,Categorical / Text,48744,26535,45.5625,2,False,,,,,,0,"false (26,179); true (356)",No issues flagged
+application_test.csv,OBS_30_CNT_SOCIAL_CIRCLE,DOUBLE,Numeric,48744,48715,0.0595,28,False,0.0,354.0,0,26025,0,,,No issues flagged
+application_test.csv,DEF_30_CNT_SOCIAL_CIRCLE,DOUBLE,Numeric,48744,48715,0.0595,8,False,0.0,34.0,0,43195,0,,,No issues flagged
+application_test.csv,OBS_60_CNT_SOCIAL_CIRCLE,DOUBLE,Numeric,48744,48715,0.0595,27,False,0.0,351.0,0,26140,0,,,No issues flagged
+application_test.csv,DEF_60_CNT_SOCIAL_CIRCLE,DOUBLE,Numeric,48744,48715,0.0595,7,False,0.0,24.0,0,44614,0,,,No issues flagged
+application_test.csv,DAYS_LAST_PHONE_CHANGE,DOUBLE,Relative Time Offset,48744,48744,0.0,3579,False,-4361.0,0.0,42943,5801,0,,,Relative day/month offset (not calendar date)
+application_test.csv,FLAG_DOCUMENT_2,BIGINT,Binary / Indicator Flag,48744,48744,0.0,1,True,0,0,0,48744,0,,"0 (48,744)",Constant or all-null column
+application_test.csv,FLAG_DOCUMENT_3,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,10401,0,,"1 (38,343); 0 (10,401)",No issues flagged
+application_test.csv,FLAG_DOCUMENT_4,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,48739,0,,"0 (48,739); 1 (5)",No issues flagged
+application_test.csv,FLAG_DOCUMENT_5,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,48025,0,,"0 (48,025); 1 (719)",No issues flagged
+application_test.csv,FLAG_DOCUMENT_6,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,44480,0,,"0 (44,480); 1 (4,264)",No issues flagged
+application_test.csv,FLAG_DOCUMENT_7,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,48742,0,,"0 (48,742); 1 (2)",No issues flagged
+application_test.csv,FLAG_DOCUMENT_8,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,44432,0,,"0 (44,432); 1 (4,312)",No issues flagged
+application_test.csv,FLAG_DOCUMENT_9,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,48525,0,,"0 (48,525); 1 (219)",No issues flagged
+application_test.csv,FLAG_DOCUMENT_10,BIGINT,Binary / Indicator Flag,48744,48744,0.0,1,True,0,0,0,48744,0,,"0 (48,744)",Constant or all-null column
+application_test.csv,FLAG_DOCUMENT_11,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,48687,0,,"0 (48,687); 1 (57)",No issues flagged
+application_test.csv,FLAG_DOCUMENT_12,BIGINT,Binary / Indicator Flag,48744,48744,0.0,1,True,0,0,0,48744,0,,"0 (48,744)",Constant or all-null column
+application_test.csv,FLAG_DOCUMENT_13,BIGINT,Binary / Indicator Flag,48744,48744,0.0,1,True,0,0,0,48744,0,,"0 (48,744)",Constant or all-null column
+application_test.csv,FLAG_DOCUMENT_14,BIGINT,Binary / Indicator Flag,48744,48744,0.0,1,True,0,0,0,48744,0,,"0 (48,744)",Constant or all-null column
+application_test.csv,FLAG_DOCUMENT_15,BIGINT,Binary / Indicator Flag,48744,48744,0.0,1,True,0,0,0,48744,0,,"0 (48,744)",Constant or all-null column
+application_test.csv,FLAG_DOCUMENT_16,BIGINT,Binary / Indicator Flag,48744,48744,0.0,1,True,0,0,0,48744,0,,"0 (48,744)",Constant or all-null column
+application_test.csv,FLAG_DOCUMENT_17,BIGINT,Binary / Indicator Flag,48744,48744,0.0,1,True,0,0,0,48744,0,,"0 (48,744)",Constant or all-null column
+application_test.csv,FLAG_DOCUMENT_18,BIGINT,Binary / Indicator Flag,48744,48744,0.0,2,False,0,1,0,48668,0,,"0 (48,668); 1 (76)",No issues flagged
+application_test.csv,FLAG_DOCUMENT_19,BIGINT,Binary / Indicator Flag,48744,48744,0.0,1,True,0,0,0,48744,0,,"0 (48,744)",Constant or all-null column
+application_test.csv,FLAG_DOCUMENT_20,BIGINT,Binary / Indicator Flag,48744,48744,0.0,1,True,0,0,0,48744,0,,"0 (48,744)",Constant or all-null column
+application_test.csv,FLAG_DOCUMENT_21,BIGINT,Binary / Indicator Flag,48744,48744,0.0,1,True,0,0,0,48744,0,,"0 (48,744)",Constant or all-null column
+application_test.csv,AMT_REQ_CREDIT_BUREAU_HOUR,DOUBLE,Numeric,48744,42695,12.4097,3,False,0.0,2.0,0,42606,0,,,No issues flagged
+application_test.csv,AMT_REQ_CREDIT_BUREAU_DAY,DOUBLE,Numeric,48744,42695,12.4097,3,False,0.0,2.0,0,42625,0,,,No issues flagged
+application_test.csv,AMT_REQ_CREDIT_BUREAU_WEEK,DOUBLE,Numeric,48744,42695,12.4097,3,False,0.0,2.0,0,42579,0,,,No issues flagged
+application_test.csv,AMT_REQ_CREDIT_BUREAU_MON,DOUBLE,Numeric,48744,42695,12.4097,7,False,0.0,6.0,0,42341,0,,,No issues flagged
+application_test.csv,AMT_REQ_CREDIT_BUREAU_QRT,DOUBLE,Numeric,48744,42695,12.4097,8,False,0.0,7.0,0,23559,0,,,No issues flagged
+application_test.csv,AMT_REQ_CREDIT_BUREAU_YEAR,DOUBLE,Numeric,48744,42695,12.4097,16,False,0.0,17.0,0,10839,0,,,No issues flagged
+application_train.csv,SK_ID_CURR,BIGINT,Identifier (Key),307511,307511,0.0,307511,False,100002,456255,0,0,,,,No issues flagged
+application_train.csv,TARGET,BIGINT,Target Variable,307511,307511,0.0,2,False,0,1,0,282686,0,,,No issues flagged
+application_train.csv,NAME_CONTRACT_TYPE,VARCHAR,Categorical / Text,307511,307511,0.0,2,False,,,,,,0,"Cash loans (278,232); Revolving loans (29,279)",No issues flagged
+application_train.csv,CODE_GENDER,VARCHAR,Categorical / Text,307511,307511,0.0,3,False,,,,,,4,"F (202,448); M (105,059); XNA (4)",Contains XNA/XAP placeholder (4 rows)
+application_train.csv,FLAG_OWN_CAR,VARCHAR,Binary / Indicator Flag,307511,307511,0.0,2,False,,,,,,0,"N (202,924); Y (104,587)",No issues flagged
+application_train.csv,FLAG_OWN_REALTY,VARCHAR,Binary / Indicator Flag,307511,307511,0.0,2,False,,,,,,0,"Y (213,312); N (94,199)",No issues flagged
+application_train.csv,CNT_CHILDREN,BIGINT,Numeric,307511,307511,0.0,15,False,0,19,0,215371,0,,,No issues flagged
+application_train.csv,AMT_INCOME_TOTAL,DOUBLE,Numeric,307511,307511,0.0,2548,False,25650.0,117000000.0,0,0,0,,,No issues flagged
+application_train.csv,AMT_CREDIT,DOUBLE,Numeric,307511,307511,0.0,5603,False,45000.0,4050000.0,0,0,0,,,No issues flagged
+application_train.csv,AMT_ANNUITY,DOUBLE,Numeric,307511,307499,0.0039,13672,False,1615.5,258025.5,0,0,0,,,No issues flagged
+application_train.csv,AMT_GOODS_PRICE,DOUBLE,Numeric,307511,307233,0.0904,1002,False,40500.0,4050000.0,0,0,0,,,No issues flagged
+application_train.csv,NAME_TYPE_SUITE,VARCHAR,Categorical / Text,307511,306219,0.4201,7,False,,,,,,0,"Unaccompanied (248,526); Family (40,149); Spouse, partner (11,370); Children (3,267); Other_B (1,770); Other_A (866); Group of people (271)",No issues flagged
+application_train.csv,NAME_INCOME_TYPE,VARCHAR,Categorical / Text,307511,307511,0.0,8,False,,,,,,0,"Working (158,774); Commercial associate (71,617); Pensioner (55,362); State servant (21,703); Unemployed (22); Student (18); Businessman (10); Maternity leave (5)",No issues flagged
+application_train.csv,NAME_EDUCATION_TYPE,VARCHAR,Categorical / Text,307511,307511,0.0,5,False,,,,,,0,"Secondary / secondary special (218,391); Higher education (74,863); Incomplete higher (10,277); Lower secondary (3,816); Academic degree (164)",No issues flagged
+application_train.csv,NAME_FAMILY_STATUS,VARCHAR,Categorical / Text,307511,307511,0.0,6,False,,,,,,0,"Married (196,432); Single / not married (45,444); Civil marriage (29,775); Separated (19,770); Widow (16,088); Unknown (2)",No issues flagged
+application_train.csv,NAME_HOUSING_TYPE,VARCHAR,Categorical / Text,307511,307511,0.0,6,False,,,,,,0,"House / apartment (272,868); With parents (14,840); Municipal apartment (11,183); Rented apartment (4,881); Office apartment (2,617); Co-op apartment (1,122)",No issues flagged
+application_train.csv,REGION_POPULATION_RELATIVE,DOUBLE,Numeric,307511,307511,0.0,81,False,0.00029,0.072508,0,0,0,,,No issues flagged
+application_train.csv,DAYS_BIRTH,BIGINT,Relative Time Offset,307511,307511,0.0,17460,False,-25229,-7489,307511,0,0,,,Relative day/month offset (not calendar date)
+application_train.csv,DAYS_EMPLOYED,BIGINT,Relative Time Offset,307511,307511,0.0,12574,False,-17912,365243,252135,2,55374,,,"Contains 365243 sentinel (55,374 rows); Relative day/month offset (not calendar date)"
+application_train.csv,DAYS_REGISTRATION,DOUBLE,Relative Time Offset,307511,307511,0.0,15688,False,-24672.0,0.0,307431,80,0,,,Relative day/month offset (not calendar date)
+application_train.csv,DAYS_ID_PUBLISH,BIGINT,Relative Time Offset,307511,307511,0.0,6168,False,-7197,0,307495,16,0,,,Relative day/month offset (not calendar date)
+application_train.csv,OWN_CAR_AGE,DOUBLE,Numeric,307511,104582,65.9908,62,False,0.0,91.0,0,2134,0,,,High missingness (>=50%)
+application_train.csv,FLAG_MOBIL,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,1,0,,"1 (307,510); 0 (1)",No issues flagged
+application_train.csv,FLAG_EMP_PHONE,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,55386,0,,"1 (252,125); 0 (55,386)",No issues flagged
+application_train.csv,FLAG_WORK_PHONE,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,246203,0,,"0 (246,203); 1 (61,308)",No issues flagged
+application_train.csv,FLAG_CONT_MOBILE,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,574,0,,"1 (306,937); 0 (574)",No issues flagged
+application_train.csv,FLAG_PHONE,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,221080,0,,"0 (221,080); 1 (86,431)",No issues flagged
+application_train.csv,FLAG_EMAIL,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,290069,0,,"0 (290,069); 1 (17,442)",No issues flagged
+application_train.csv,OCCUPATION_TYPE,VARCHAR,Categorical / Text,307511,211120,31.3455,18,False,,,,,,0,"Laborers (55,186); Sales staff (32,102); Core staff (27,570); Managers (21,371); Drivers (18,603); High skill tech staff (11,380); Accountants (9,813); Medicine staff (8,537); Security staff (6,721); Cooking staff (5,946); Cleaning staff (4,653); Private service staff (2,652); Low-skill Laborers (2,093); Waiters/barmen staff (1,348); Secretaries (1,305); Realty agents (751); HR staff (563); IT staff (526)",No issues flagged
+application_train.csv,CNT_FAM_MEMBERS,DOUBLE,Numeric,307511,307509,0.0007,17,False,1.0,20.0,0,0,0,,,No issues flagged
+application_train.csv,REGION_RATING_CLIENT,BIGINT,Numeric,307511,307511,0.0,3,False,1,3,0,0,0,,,No issues flagged
+application_train.csv,REGION_RATING_CLIENT_W_CITY,BIGINT,Numeric,307511,307511,0.0,3,False,1,3,0,0,0,,,No issues flagged
+application_train.csv,WEEKDAY_APPR_PROCESS_START,VARCHAR,Categorical / Text,307511,307511,0.0,7,False,,,,,,0,"TUESDAY (53,901); WEDNESDAY (51,934); MONDAY (50,714); THURSDAY (50,591); FRIDAY (50,338); SATURDAY (33,852); SUNDAY (16,181)",No issues flagged
+application_train.csv,HOUR_APPR_PROCESS_START,BIGINT,Numeric,307511,307511,0.0,24,False,0,23,0,40,0,,,No issues flagged
+application_train.csv,REG_REGION_NOT_LIVE_REGION,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,302854,0,,,No issues flagged
+application_train.csv,REG_REGION_NOT_WORK_REGION,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,291899,0,,,No issues flagged
+application_train.csv,LIVE_REGION_NOT_WORK_REGION,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,295008,0,,,No issues flagged
+application_train.csv,REG_CITY_NOT_LIVE_CITY,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,283472,0,,,No issues flagged
+application_train.csv,REG_CITY_NOT_WORK_CITY,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,236644,0,,,No issues flagged
+application_train.csv,LIVE_CITY_NOT_WORK_CITY,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,252296,0,,,No issues flagged
+application_train.csv,ORGANIZATION_TYPE,VARCHAR,Categorical / Text,307511,307511,0.0,58,False,,,,,,55374,"Business Entity Type 3 (67,992); XNA (55,374); Self-employed (38,412); Other (16,683); Medicine (11,193); Business Entity Type 2 (10,553); Government (10,404); School (8,893); Trade: type 7 (7,831); Kindergarten (6,880)","Contains XNA/XAP placeholder (55,374 rows)"
+application_train.csv,EXT_SOURCE_1,DOUBLE,Numeric,307511,134133,56.3811,114584,False,0.014568132412445587,0.9626927705613059,0,0,0,,,High missingness (>=50%)
+application_train.csv,EXT_SOURCE_2,DOUBLE,Numeric,307511,306851,0.2146,119831,False,8.173616518884397e-08,0.8549996664047012,0,0,0,,,No issues flagged
+application_train.csv,EXT_SOURCE_3,DOUBLE,Numeric,307511,246546,19.8253,814,False,0.0005272652387098817,0.8960095494948396,0,0,0,,,No issues flagged
+application_train.csv,APARTMENTS_AVG,DOUBLE,Numeric,307511,151450,50.7497,2339,False,0.0,1.0,0,751,0,,,High missingness (>=50%)
+application_train.csv,BASEMENTAREA_AVG,DOUBLE,Numeric,307511,127568,58.516,3780,False,0.0,1.0,0,14745,0,,,High missingness (>=50%)
+application_train.csv,YEARS_BEGINEXPLUATATION_AVG,DOUBLE,Numeric,307511,157504,48.781,285,False,0.0,1.0,0,514,0,,,No issues flagged
+application_train.csv,YEARS_BUILD_AVG,DOUBLE,Numeric,307511,103023,66.4978,149,False,0.0,1.0,0,102,0,,,High missingness (>=50%)
+application_train.csv,COMMONAREA_AVG,DOUBLE,Numeric,307511,92646,69.8723,3181,False,0.0,1.0,0,8442,0,,,High missingness (>=50%)
+application_train.csv,ELEVATORS_AVG,DOUBLE,Numeric,307511,143620,53.296,257,False,0.0,1.0,0,85718,0,,,High missingness (>=50%)
+application_train.csv,ENTRANCES_AVG,DOUBLE,Numeric,307511,152683,50.3488,285,False,0.0,1.0,0,323,0,,,High missingness (>=50%)
+application_train.csv,FLOORSMAX_AVG,DOUBLE,Numeric,307511,154491,49.7608,403,False,0.0,1.0,0,2938,0,,,No issues flagged
+application_train.csv,FLOORSMIN_AVG,DOUBLE,Numeric,307511,98869,67.8486,305,False,0.0,1.0,0,2320,0,,,High missingness (>=50%)
+application_train.csv,LANDAREA_AVG,DOUBLE,Numeric,307511,124921,59.3767,3527,False,0.0,1.0,0,15600,0,,,High missingness (>=50%)
+application_train.csv,LIVINGAPARTMENTS_AVG,DOUBLE,Numeric,307511,97312,68.355,1868,False,0.0,1.0,0,418,0,,,High missingness (>=50%)
+application_train.csv,LIVINGAREA_AVG,DOUBLE,Numeric,307511,153161,50.1933,5199,False,0.0,1.0,0,284,0,,,High missingness (>=50%)
+application_train.csv,NONLIVINGAPARTMENTS_AVG,DOUBLE,Numeric,307511,93997,69.433,386,False,0.0,1.0,0,54549,0,,,High missingness (>=50%)
+application_train.csv,NONLIVINGAREA_AVG,DOUBLE,Numeric,307511,137829,55.1792,3290,False,0.0,1.0,0,58735,0,,,High missingness (>=50%)
+application_train.csv,APARTMENTS_MODE,DOUBLE,Numeric,307511,151450,50.7497,760,False,0.0,1.0,0,976,0,,,High missingness (>=50%)
+application_train.csv,BASEMENTAREA_MODE,DOUBLE,Numeric,307511,127568,58.516,3841,False,0.0,1.0,0,16598,0,,,High missingness (>=50%)
+application_train.csv,YEARS_BEGINEXPLUATATION_MODE,DOUBLE,Numeric,307511,157504,48.781,221,False,0.0,1.0,0,142,0,,,No issues flagged
+application_train.csv,YEARS_BUILD_MODE,DOUBLE,Numeric,307511,103023,66.4978,154,False,0.0,1.0,0,103,0,,,High missingness (>=50%)
+application_train.csv,COMMONAREA_MODE,DOUBLE,Numeric,307511,92646,69.8723,3128,False,0.0,1.0,0,9690,0,,,High missingness (>=50%)
+application_train.csv,ELEVATORS_MODE,DOUBLE,Numeric,307511,143620,53.296,26,False,0.0,1.0,0,89498,0,,,High missingness (>=50%)
+application_train.csv,ENTRANCES_MODE,DOUBLE,Numeric,307511,152683,50.3488,30,False,0.0,1.0,0,387,0,,,High missingness (>=50%)
+application_train.csv,FLOORSMAX_MODE,DOUBLE,Numeric,307511,154491,49.7608,25,False,0.0,1.0,0,3415,0,,,No issues flagged
+application_train.csv,FLOORSMIN_MODE,DOUBLE,Numeric,307511,98869,67.8486,25,False,0.0,1.0,0,2517,0,,,High missingness (>=50%)
+application_train.csv,LANDAREA_MODE,DOUBLE,Numeric,307511,124921,59.3767,3563,False,0.0,1.0,0,17453,0,,,High missingness (>=50%)
+application_train.csv,LIVINGAPARTMENTS_MODE,DOUBLE,Numeric,307511,97312,68.355,736,False,0.0,1.0,0,519,0,,,High missingness (>=50%)
+application_train.csv,LIVINGAREA_MODE,DOUBLE,Numeric,307511,153161,50.1933,5301,False,0.0,1.0,0,444,0,,,High missingness (>=50%)
+application_train.csv,NONLIVINGAPARTMENTS_MODE,DOUBLE,Numeric,307511,93997,69.433,167,False,0.0,1.0,0,59255,0,,,High missingness (>=50%)
+application_train.csv,NONLIVINGAREA_MODE,DOUBLE,Numeric,307511,137829,55.1792,3327,False,0.0,1.0,0,67126,0,,,High missingness (>=50%)
+application_train.csv,APARTMENTS_MEDI,DOUBLE,Numeric,307511,151450,50.7497,1148,False,0.0,1.0,0,771,0,,,High missingness (>=50%)
+application_train.csv,BASEMENTAREA_MEDI,DOUBLE,Numeric,307511,127568,58.516,3772,False,0.0,1.0,0,14991,0,,,High missingness (>=50%)
+application_train.csv,YEARS_BEGINEXPLUATATION_MEDI,DOUBLE,Numeric,307511,157504,48.781,245,False,0.0,1.0,0,548,0,,,No issues flagged
+application_train.csv,YEARS_BUILD_MEDI,DOUBLE,Numeric,307511,103023,66.4978,151,False,0.0,1.0,0,101,0,,,High missingness (>=50%)
+application_train.csv,COMMONAREA_MEDI,DOUBLE,Numeric,307511,92646,69.8723,3202,False,0.0,1.0,0,8691,0,,,High missingness (>=50%)
+application_train.csv,ELEVATORS_MEDI,DOUBLE,Numeric,307511,143620,53.296,46,False,0.0,1.0,0,87026,0,,,High missingness (>=50%)
+application_train.csv,ENTRANCES_MEDI,DOUBLE,Numeric,307511,152683,50.3488,46,False,0.0,1.0,0,329,0,,,High missingness (>=50%)
+application_train.csv,FLOORSMAX_MEDI,DOUBLE,Numeric,307511,154491,49.7608,49,False,0.0,1.0,0,2995,0,,,No issues flagged
+application_train.csv,FLOORSMIN_MEDI,DOUBLE,Numeric,307511,98869,67.8486,47,False,0.0,1.0,0,2351,0,,,High missingness (>=50%)
+application_train.csv,LANDAREA_MEDI,DOUBLE,Numeric,307511,124921,59.3767,3560,False,0.0,1.0,0,15919,0,,,High missingness (>=50%)
+application_train.csv,LIVINGAPARTMENTS_MEDI,DOUBLE,Numeric,307511,97312,68.355,1097,False,0.0,1.0,0,433,0,,,High missingness (>=50%)
+application_train.csv,LIVINGAREA_MEDI,DOUBLE,Numeric,307511,153161,50.1933,5281,False,0.0,1.0,0,299,0,,,High missingness (>=50%)
+application_train.csv,NONLIVINGAPARTMENTS_MEDI,DOUBLE,Numeric,307511,93997,69.433,214,False,0.0,1.0,0,56097,0,,,High missingness (>=50%)
+application_train.csv,NONLIVINGAREA_MEDI,DOUBLE,Numeric,307511,137829,55.1792,3323,False,0.0,1.0,0,60954,0,,,High missingness (>=50%)
+application_train.csv,FONDKAPREMONT_MODE,VARCHAR,Categorical / Text,307511,97216,68.3862,4,False,,,,,,0,"reg oper account (73,830); reg oper spec account (12,080); not specified (5,687); org spec account (5,619)",High missingness (>=50%)
+application_train.csv,HOUSETYPE_MODE,VARCHAR,Categorical / Text,307511,153214,50.1761,3,False,,,,,,0,"block of flats (150,503); specific housing (1,499); terraced house (1,212)",High missingness (>=50%)
+application_train.csv,TOTALAREA_MODE,DOUBLE,Numeric,307511,159080,48.2685,5116,False,0.0,1.0,0,582,0,,,No issues flagged
+application_train.csv,WALLSMATERIAL_MODE,VARCHAR,Categorical / Text,307511,151170,50.8408,7,False,,,,,,0,"Panel (66,040); Stone, brick (64,815); Block (9,253); Wooden (5,362); Mixed (2,296); Monolithic (1,779); Others (1,625)",High missingness (>=50%)
+application_train.csv,EMERGENCYSTATE_MODE,BOOLEAN,Categorical / Text,307511,161756,47.3983,2,False,,,,,,0,"false (159,428); true (2,328)",No issues flagged
+application_train.csv,OBS_30_CNT_SOCIAL_CIRCLE,DOUBLE,Numeric,307511,306490,0.332,33,False,0.0,348.0,0,163910,0,,,No issues flagged
+application_train.csv,DEF_30_CNT_SOCIAL_CIRCLE,DOUBLE,Numeric,307511,306490,0.332,10,False,0.0,34.0,0,271324,0,,,No issues flagged
+application_train.csv,OBS_60_CNT_SOCIAL_CIRCLE,DOUBLE,Numeric,307511,306490,0.332,33,False,0.0,344.0,0,164666,0,,,No issues flagged
+application_train.csv,DEF_60_CNT_SOCIAL_CIRCLE,DOUBLE,Numeric,307511,306490,0.332,9,False,0.0,24.0,0,280721,0,,,No issues flagged
+application_train.csv,DAYS_LAST_PHONE_CHANGE,DOUBLE,Relative Time Offset,307511,307510,0.0003,3773,False,-4292.0,0.0,269838,37672,0,,,Relative day/month offset (not calendar date)
+application_train.csv,FLAG_DOCUMENT_2,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,307498,0,,"0 (307,498); 1 (13)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_3,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,89171,0,,"1 (218,340); 0 (89,171)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_4,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,307486,0,,"0 (307,486); 1 (25)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_5,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,302863,0,,"0 (302,863); 1 (4,648)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_6,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,280433,0,,"0 (280,433); 1 (27,078)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_7,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,307452,0,,"0 (307,452); 1 (59)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_8,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,282487,0,,"0 (282,487); 1 (25,024)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_9,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,306313,0,,"0 (306,313); 1 (1,198)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_10,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,307504,0,,"0 (307,504); 1 (7)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_11,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,306308,0,,"0 (306,308); 1 (1,203)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_12,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,307509,0,,"0 (307,509); 1 (2)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_13,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,306427,0,,"0 (306,427); 1 (1,084)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_14,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,306608,0,,"0 (306,608); 1 (903)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_15,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,307139,0,,"0 (307,139); 1 (372)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_16,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,304458,0,,"0 (304,458); 1 (3,053)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_17,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,307429,0,,"0 (307,429); 1 (82)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_18,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,305011,0,,"0 (305,011); 1 (2,500)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_19,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,307328,0,,"0 (307,328); 1 (183)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_20,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,307355,0,,"0 (307,355); 1 (156)",No issues flagged
+application_train.csv,FLAG_DOCUMENT_21,BIGINT,Binary / Indicator Flag,307511,307511,0.0,2,False,0,1,0,307408,0,,"0 (307,408); 1 (103)",No issues flagged
+application_train.csv,AMT_REQ_CREDIT_BUREAU_HOUR,DOUBLE,Numeric,307511,265992,13.5016,5,False,0.0,4.0,0,264366,0,,,No issues flagged
+application_train.csv,AMT_REQ_CREDIT_BUREAU_DAY,DOUBLE,Numeric,307511,265992,13.5016,9,False,0.0,9.0,0,264503,0,,,No issues flagged
+application_train.csv,AMT_REQ_CREDIT_BUREAU_WEEK,DOUBLE,Numeric,307511,265992,13.5016,9,False,0.0,8.0,0,257456,0,,,No issues flagged
+application_train.csv,AMT_REQ_CREDIT_BUREAU_MON,DOUBLE,Numeric,307511,265992,13.5016,24,False,0.0,27.0,0,222233,0,,,No issues flagged
+application_train.csv,AMT_REQ_CREDIT_BUREAU_QRT,DOUBLE,Numeric,307511,265992,13.5016,11,False,0.0,261.0,0,215417,0,,,No issues flagged
+application_train.csv,AMT_REQ_CREDIT_BUREAU_YEAR,DOUBLE,Numeric,307511,265992,13.5016,25,False,0.0,25.0,0,71801,0,,,No issues flagged
+bureau.csv,SK_ID_CURR,BIGINT,Identifier (Key),1716428,1716428,0.0,305811,False,100001,456255,0,0,,,,No issues flagged
+bureau.csv,SK_ID_BUREAU,BIGINT,Identifier (Key),1716428,1716428,0.0,1716428,False,5000000,6843457,0,0,,,,No issues flagged
+bureau.csv,CREDIT_ACTIVE,VARCHAR,Categorical / Text,1716428,1716428,0.0,4,False,,,,,,0,"Closed (1,079,273); Active (630,607); Sold (6,527); Bad debt (21)",No issues flagged
+bureau.csv,CREDIT_CURRENCY,VARCHAR,Categorical / Text,1716428,1716428,0.0,4,False,,,,,,0,"currency 1 (1,715,020); currency 2 (1,224); currency 3 (174); currency 4 (10)",No issues flagged
+bureau.csv,DAYS_CREDIT,BIGINT,Relative Time Offset,1716428,1716428,0.0,2923,False,-2922,0,1716403,25,0,,,Relative day/month offset (not calendar date)
+bureau.csv,CREDIT_DAY_OVERDUE,BIGINT,Numeric,1716428,1716428,0.0,942,False,0,2792,0,1712211,0,,,No issues flagged
+bureau.csv,DAYS_CREDIT_ENDDATE,DOUBLE,Relative Time Offset,1716428,1610875,6.1496,14096,False,-42060.0,31199.0,1007389,883,0,,,Relative day/month offset (not calendar date)
+bureau.csv,DAYS_ENDDATE_FACT,DOUBLE,Relative Time Offset,1716428,1082775,36.917,2917,False,-42023.0,0.0,1082711,64,0,,,Relative day/month offset (not calendar date)
+bureau.csv,AMT_CREDIT_MAX_OVERDUE,DOUBLE,Numeric,1716428,591940,65.5133,68251,False,0.0,115987185.0,0,470650,0,,,High missingness (>=50%)
+bureau.csv,CNT_CREDIT_PROLONG,BIGINT,Numeric,1716428,1716428,0.0,10,False,0,9,0,1707314,0,,,No issues flagged
+bureau.csv,AMT_CREDIT_SUM,DOUBLE,Numeric,1716428,1716415,0.0008,236708,False,0.0,585000000.0,0,66582,0,,,No issues flagged
+bureau.csv,AMT_CREDIT_SUM_DEBT,DOUBLE,Numeric,1716428,1458759,15.0119,226537,False,-4705600.32,170100000.0,8418,1016434,0,,,"Negative values in AMT/CNT column (8,418 rows)"
+bureau.csv,AMT_CREDIT_SUM_LIMIT,DOUBLE,Numeric,1716428,1124648,34.4774,51726,False,-586406.115,4705600.32,351,1050142,0,,,Negative values in AMT/CNT column (351 rows)
+bureau.csv,AMT_CREDIT_SUM_OVERDUE,DOUBLE,Numeric,1716428,1716428,0.0,1616,False,0.0,3756681.0,0,1712270,0,,,No issues flagged
+bureau.csv,CREDIT_TYPE,VARCHAR,Categorical / Text,1716428,1716428,0.0,15,False,,,,,,0,"Consumer credit (1,251,615); Credit card (402,195); Car loan (27,690); Mortgage (18,391); Microloan (12,413); Loan for business development (1,975); Another type of loan (1,017); Unknown type of loan (555); Loan for working capital replenishment (469); Cash loan (non-earmarked) (56); Real estate loan (27); Loan for the purchase of equipment (19); Loan for purchase of shares (margin lending) (4); Interbank credit (1); Mobile operator loan (1)",No issues flagged
+bureau.csv,DAYS_CREDIT_UPDATE,BIGINT,Relative Time Offset,1716428,1716428,0.0,2982,False,-41947,372,1715806,605,0,,,Relative day/month offset (not calendar date)
+bureau.csv,AMT_ANNUITY,DOUBLE,Numeric,1716428,489637,71.4735,40321,False,0.0,118453423.5,0,256915,0,,,Extreme missingness (>=70%)
+bureau_balance.csv,SK_ID_BUREAU,BIGINT,Identifier (Key),27299925,27299925,0.0,817395,False,5001709,6842888,0,0,,,,No issues flagged
+bureau_balance.csv,MONTHS_BALANCE,BIGINT,Relative Time Offset,27299925,27299925,0.0,97,False,-96,0,26688960,610965,0,,,Relative day/month offset (not calendar date)
+bureau_balance.csv,STATUS,VARCHAR,Categorical / Text,27299925,27299925,0.0,8,False,,,,,,0,"C (13,646,993); 0 (7,499,507); X (5,810,482); 1 (242,347); 5 (62,406); 2 (23,419); 3 (8,924); 4 (5,847)","Mixed numeric strings (7,842,450 rows)"
+credit_card_balance.csv,SK_ID_PREV,BIGINT,Identifier (Key),3840312,3840312,0.0,104307,False,1000018,2843496,0,0,,,,No issues flagged
+credit_card_balance.csv,SK_ID_CURR,BIGINT,Identifier (Key),3840312,3840312,0.0,103558,False,100006,456250,0,0,,,,No issues flagged
+credit_card_balance.csv,MONTHS_BALANCE,BIGINT,Relative Time Offset,3840312,3840312,0.0,96,False,-96,-1,3840312,0,0,,,Relative day/month offset (not calendar date)
+credit_card_balance.csv,AMT_BALANCE,DOUBLE,Numeric,3840312,3840312,0.0,1347904,False,-420250.185,1505902.185,2345,2156420,0,,,"Negative values in AMT/CNT column (2,345 rows)"
+credit_card_balance.csv,AMT_CREDIT_LIMIT_ACTUAL,BIGINT,Numeric,3840312,3840312,0.0,181,False,0,1350000,0,753823,0,,,No issues flagged
+credit_card_balance.csv,AMT_DRAWINGS_ATM_CURRENT,DOUBLE,Numeric,3840312,3090496,19.5249,2267,False,-6827.31,2115000.0,1,2665718,0,,,Negative values in AMT/CNT column (1 rows)
+credit_card_balance.csv,AMT_DRAWINGS_CURRENT,DOUBLE,Numeric,3840312,3840312,0.0,187005,False,-6211.62,2287098.315,3,3223443,0,,,Negative values in AMT/CNT column (3 rows)
+credit_card_balance.csv,AMT_DRAWINGS_OTHER_CURRENT,DOUBLE,Numeric,3840312,3090496,19.5249,1832,False,0.0,1529847.0,0,3078163,0,,,No issues flagged
+credit_card_balance.csv,AMT_DRAWINGS_POS_CURRENT,DOUBLE,Numeric,3840312,3090496,19.5249,168748,False,0.0,2239274.16,0,2825595,0,,,No issues flagged
+credit_card_balance.csv,AMT_INST_MIN_REGULARITY,DOUBLE,Numeric,3840312,3535076,7.9482,312266,False,0.0,202882.005,0,1928864,0,,,No issues flagged
+credit_card_balance.csv,AMT_PAYMENT_CURRENT,DOUBLE,Numeric,3840312,3072324,19.9981,163209,False,0.0,4289207.445,0,390507,0,,,No issues flagged
+credit_card_balance.csv,AMT_PAYMENT_TOTAL_CURRENT,DOUBLE,Numeric,3840312,3840312,0.0,182957,False,0.0,4278315.69,0,2172223,0,,,No issues flagged
+credit_card_balance.csv,AMT_RECEIVABLE_PRINCIPAL,DOUBLE,Numeric,3840312,3840312,0.0,1195839,False,-423305.82,1472316.795,2428,2296167,0,,,"Negative values in AMT/CNT column (2,428 rows)"
+credit_card_balance.csv,AMT_RECIVABLE,DOUBLE,Numeric,3840312,3840312,0.0,1338878,False,-420250.185,1493338.185,109338,2113816,0,,,"Negative values in AMT/CNT column (109,338 rows)"
+credit_card_balance.csv,AMT_TOTAL_RECEIVABLE,DOUBLE,Numeric,3840312,3840312,0.0,1339008,False,-420250.185,1493338.185,109330,2113643,0,,,"Negative values in AMT/CNT column (109,330 rows)"
+credit_card_balance.csv,CNT_DRAWINGS_ATM_CURRENT,DOUBLE,Numeric,3840312,3090496,19.5249,44,False,0.0,51.0,0,2665718,0,,,No issues flagged
+credit_card_balance.csv,CNT_DRAWINGS_CURRENT,BIGINT,Numeric,3840312,3840312,0.0,129,False,0,165,0,3229952,0,,,No issues flagged
+credit_card_balance.csv,CNT_DRAWINGS_OTHER_CURRENT,DOUBLE,Numeric,3840312,3090496,19.5249,11,False,0.0,12.0,0,3077688,0,,,No issues flagged
+credit_card_balance.csv,CNT_DRAWINGS_POS_CURRENT,DOUBLE,Numeric,3840312,3090496,19.5249,133,False,0.0,165.0,0,2825594,0,,,No issues flagged
+credit_card_balance.csv,CNT_INSTALMENT_MATURE_CUM,DOUBLE,Numeric,3840312,3535076,7.9482,121,False,0.0,120.0,0,551467,0,,,No issues flagged
+credit_card_balance.csv,NAME_CONTRACT_STATUS,VARCHAR,Categorical / Text,3840312,3840312,0.0,7,False,,,,,,0,"Active (3,698,436); Completed (128,918); Signed (11,058); Demand (1,365); Sent proposal (513); Refused (17); Approved (5)",No issues flagged
+credit_card_balance.csv,SK_DPD,BIGINT,Numeric,3840312,3840312,0.0,917,False,0,3260,0,3686957,0,,,No issues flagged
+credit_card_balance.csv,SK_DPD_DEF,BIGINT,Numeric,3840312,3840312,0.0,378,False,0,3260,0,3750972,0,,,No issues flagged
+HomeCredit_columns_description.csv,row_index,BIGINT,Numeric,219,219,0.0,219,False,1,221,0,0,0,,,No issues flagged
+HomeCredit_columns_description.csv,Table,VARCHAR,Categorical / Text,219,219,0.0,7,False,,,,,,0,application_{train|test}.csv (122); previous_application.csv (38); credit_card_balance.csv (23); bureau.csv (17); POS_CASH_balance.csv (8); installments_payments.csv (8); bureau_balance.csv (3),No issues flagged
+HomeCredit_columns_description.csv,Row,VARCHAR,Categorical / Text,219,219,0.0,196,False,,,,,,0,SK_ID_CURR (6); SK_ID_PREV  (4); AMT_ANNUITY (3); MONTHS_BALANCE (3); NAME_CONTRACT_STATUS (3); AMT_CREDIT (2); AMT_GOODS_PRICE (2); HOUR_APPR_PROCESS_START (2); NAME_CONTRACT_TYPE (2); NAME_TYPE_SUITE (2),No issues flagged
+HomeCredit_columns_description.csv,Description,VARCHAR,Categorical / Text,219,219,0.0,163,False,,,,,,0,"Normalized information about building where the client lives, What is average (_AVG suffix), modus (_MODE suffix), median (_MEDI suffix) apartment size, common area, living area, age of building, number of elevators, number of entrances, state of the building, number of floor (47); ID of loan in our sample (5); Normalized score from external data source (3); Did client provide home phone (1=YES, 0=NO) (2); ID of previous credit in Home credit related to loan in our sample. (One loan in our sample can have 0,1,2 or more previous loans in Home Credit) (2); Interest rate normalized on previous credit (2); Month of balance relative to application date (-1 means the freshest balance date) (2); Age of client's car (1); Amount drawing at ATM during the month of the previous credit (1); Amount drawing during the month of the previous credit (1)",No issues flagged
+HomeCredit_columns_description.csv,Special,VARCHAR,Categorical / Text,219,86,60.7306,7,False,,,,,,0,normalized (53); time only relative to the application (19); hashed (9); rounded (2); grouped (1); normalized  (1); recoded (1),High missingness (>=50%)
+installments_payments.csv,SK_ID_PREV,BIGINT,Identifier (Key),13605401,13605401,0.0,997752,False,1000001,2843499,0,0,,,,No issues flagged
+installments_payments.csv,SK_ID_CURR,BIGINT,Identifier (Key),13605401,13605401,0.0,339587,False,100001,456255,0,0,,,,No issues flagged
+installments_payments.csv,NUM_INSTALMENT_VERSION,DOUBLE,Numeric,13605401,13605401,0.0,65,False,0.0,178.0,0,4082498,0,,,No issues flagged
+installments_payments.csv,NUM_INSTALMENT_NUMBER,BIGINT,Numeric,13605401,13605401,0.0,277,False,1,277,0,0,0,,,No issues flagged
+installments_payments.csv,DAYS_INSTALMENT,DOUBLE,Relative Time Offset,13605401,13605401,0.0,2922,False,-2922.0,-1.0,13605401,0,0,,,Relative day/month offset (not calendar date)
+installments_payments.csv,DAYS_ENTRY_PAYMENT,DOUBLE,Relative Time Offset,13605401,13602496,0.0214,3039,False,-4921.0,-1.0,13602496,0,0,,,Relative day/month offset (not calendar date)
+installments_payments.csv,AMT_INSTALMENT,DOUBLE,Numeric,13605401,13605401,0.0,902539,False,0.0,3771487.845,0,290,0,,,No issues flagged
+installments_payments.csv,AMT_PAYMENT,DOUBLE,Numeric,13605401,13602496,0.0214,944235,False,0.0,3771487.845,0,1440,0,,,No issues flagged
+POS_CASH_balance.csv,SK_ID_PREV,BIGINT,Identifier (Key),10001358,10001358,0.0,936325,False,1000001,2843499,0,0,,,,No issues flagged
+POS_CASH_balance.csv,SK_ID_CURR,BIGINT,Identifier (Key),10001358,10001358,0.0,337252,False,100001,456255,0,0,,,,No issues flagged
+POS_CASH_balance.csv,MONTHS_BALANCE,BIGINT,Relative Time Offset,10001358,10001358,0.0,96,False,-96,-1,10001358,0,0,,,Relative day/month offset (not calendar date)
+POS_CASH_balance.csv,CNT_INSTALMENT,DOUBLE,Numeric,10001358,9975287,0.2607,73,False,1.0,92.0,0,0,0,,,No issues flagged
+POS_CASH_balance.csv,CNT_INSTALMENT_FUTURE,DOUBLE,Numeric,10001358,9975271,0.2608,79,False,0.0,85.0,0,1185960,0,,,No issues flagged
+POS_CASH_balance.csv,NAME_CONTRACT_STATUS,VARCHAR,Categorical / Text,10001358,10001358,0.0,9,False,,,,,,2,"Active (9,151,119); Completed (744,883); Signed (87,260); Demand (7,065); Returned to the store (5,461); Approved (4,917); Amortized debt (636); Canceled (15); XNA (2)",Contains XNA/XAP placeholder (2 rows)
+POS_CASH_balance.csv,SK_DPD,BIGINT,Numeric,10001358,10001358,0.0,3400,False,0,4231,0,9706131,0,,,No issues flagged
+POS_CASH_balance.csv,SK_DPD_DEF,BIGINT,Numeric,10001358,10001358,0.0,2307,False,0,3595,0,9887389,0,,,No issues flagged
+previous_application.csv,SK_ID_PREV,BIGINT,Identifier (Key),1670214,1670214,0.0,1670214,False,1000001,2845382,0,0,,,,No issues flagged
+previous_application.csv,SK_ID_CURR,BIGINT,Identifier (Key),1670214,1670214,0.0,338857,False,100001,456255,0,0,,,,No issues flagged
+previous_application.csv,NAME_CONTRACT_TYPE,VARCHAR,Categorical / Text,1670214,1670214,0.0,4,False,,,,,,346,"Cash loans (747,553); Consumer loans (729,151); Revolving loans (193,164); XNA (346)",Contains XNA/XAP placeholder (346 rows)
+previous_application.csv,AMT_ANNUITY,DOUBLE,Numeric,1670214,1297979,22.2867,357959,False,0.0,418058.145,0,1637,0,,,No issues flagged
+previous_application.csv,AMT_APPLICATION,DOUBLE,Numeric,1670214,1670214,0.0,93885,False,0.0,6905160.0,0,392402,0,,,No issues flagged
+previous_application.csv,AMT_CREDIT,DOUBLE,Numeric,1670214,1670213,0.0001,86803,False,0.0,6905160.0,0,336768,0,,,No issues flagged
+previous_application.csv,AMT_DOWN_PAYMENT,DOUBLE,Numeric,1670214,774370,53.6365,29278,False,-0.9,3060045.0,2,369854,0,,,High missingness (>=50%); Negative values in AMT/CNT column (2 rows)
+previous_application.csv,AMT_GOODS_PRICE,DOUBLE,Numeric,1670214,1284699,23.0818,93885,False,0.0,6905160.0,0,6869,0,,,No issues flagged
+previous_application.csv,WEEKDAY_APPR_PROCESS_START,VARCHAR,Categorical / Text,1670214,1670214,0.0,7,False,,,,,,0,"TUESDAY (255,118); WEDNESDAY (255,010); MONDAY (253,557); FRIDAY (252,048); THURSDAY (249,099); SATURDAY (240,631); SUNDAY (164,751)",No issues flagged
+previous_application.csv,HOUR_APPR_PROCESS_START,BIGINT,Numeric,1670214,1670214,0.0,24,False,0,23,0,109,0,,,No issues flagged
+previous_application.csv,FLAG_LAST_APPL_PER_CONTRACT,VARCHAR,Binary / Indicator Flag,1670214,1670214,0.0,2,False,,,,,,0,"Y (1,661,739); N (8,475)",No issues flagged
+previous_application.csv,NFLAG_LAST_APPL_IN_DAY,BIGINT,Binary / Low-Cardinality Numeric,1670214,1670214,0.0,2,False,0,1,0,5900,0,,,No issues flagged
+previous_application.csv,RATE_DOWN_PAYMENT,DOUBLE,Numeric,1670214,774370,53.6365,207033,False,-1.4978763414307847e-05,1.0,2,369854,0,,,High missingness (>=50%)
+previous_application.csv,RATE_INTEREST_PRIMARY,DOUBLE,Numeric,1670214,5951,99.6437,148,False,0.03478125354187918,1.0,0,0,0,,,Extreme missingness (>=70%)
+previous_application.csv,RATE_INTEREST_PRIVILEGED,DOUBLE,Numeric,1670214,5951,99.6437,25,False,0.3731501057082452,1.0,0,0,0,,,Extreme missingness (>=70%)
+previous_application.csv,NAME_CASH_LOAN_PURPOSE,VARCHAR,Categorical / Text,1670214,1670214,0.0,25,False,,,,,,1600579,"XAP (922,661); XNA (677,918); Repairs (23,765); Other (15,608); Urgent needs (8,412); Buying a used car (2,888); Building a house or an annex (2,693); Everyday expenses (2,416); Medicine (2,174); Payments on other loans (1,931); Education (1,573); Journey (1,239); Purchase of electronic equipment (1,061); Buying a new car (1,012); Wedding / gift / holiday (962); Buying a home (865); Car repairs (797); Furniture (749); Buying a holiday home / land (533); Business development (426); Gasification / water supply (300); Buying a garage (136); Hobby (55); Money for a third person (25); Refusal to name the goal (15)","Contains XNA/XAP placeholder (1,600,579 rows)"
+previous_application.csv,NAME_CONTRACT_STATUS,VARCHAR,Categorical / Text,1670214,1670214,0.0,4,False,,,,,,0,"Approved (1,036,781); Canceled (316,319); Refused (290,678); Unused offer (26,436)",No issues flagged
+previous_application.csv,DAYS_DECISION,BIGINT,Relative Time Offset,1670214,1670214,0.0,2922,False,-2922,-1,1670214,0,0,,,Relative day/month offset (not calendar date)
+previous_application.csv,NAME_PAYMENT_TYPE,VARCHAR,Categorical / Text,1670214,1670214,0.0,4,False,,,,,,627384,"Cash through the bank (1,033,552); XNA (627,384); Non-cash from your account (8,193); Cashless from the account of the employer (1,085)","Contains XNA/XAP placeholder (627,384 rows)"
+previous_application.csv,CODE_REJECT_REASON,VARCHAR,Categorical / Text,1670214,1670214,0.0,9,False,,,,,,1358337,"XAP (1,353,093); HC (175,231); LIMIT (55,680); SCO (37,467); CLIENT (26,436); SCOFR (12,811); XNA (5,244); VERIF (3,535); SYSTEM (717)","Contains XNA/XAP placeholder (1,358,337 rows)"
+previous_application.csv,NAME_TYPE_SUITE,VARCHAR,Categorical / Text,1670214,849809,49.1198,7,False,,,,,,0,"Unaccompanied (508,970); Family (213,263); Spouse, partner (67,069); Children (31,566); Other_B (17,624); Other_A (9,077); Group of people (2,240)",No issues flagged
+previous_application.csv,NAME_CLIENT_TYPE,VARCHAR,Categorical / Text,1670214,1670214,0.0,4,False,,,,,,1941,"Repeater (1,231,261); New (301,363); Refreshed (135,649); XNA (1,941)","Contains XNA/XAP placeholder (1,941 rows)"
+previous_application.csv,NAME_GOODS_CATEGORY,VARCHAR,Categorical / Text,1670214,1670214,0.0,28,False,,,,,,950809,"XNA (950,809); Mobile (224,708); Consumer Electronics (121,576); Computers (105,769); Audio/Video (99,441); Furniture (53,656); Photo / Cinema Equipment (25,021); Construction Materials (24,995); Clothing and Accessories (23,554); Auto Accessories (7,381); Jewelry (6,290); Homewares (5,023); Medical Supplies (3,843); Vehicles (3,370); Sport and Leisure (2,981); Gardening (2,668); Other (2,554); Office Appliances (2,333); Tourism (1,659); Medicine (1,550); Direct Sales (446); Fitness (209); Additional Service (128); Education (107); Weapon (77); Insurance (64); Animals (1); House Construction (1)","Contains XNA/XAP placeholder (950,809 rows)"
+previous_application.csv,NAME_PORTFOLIO,VARCHAR,Categorical / Text,1670214,1670214,0.0,5,False,,,,,,372230,"POS (691,011); Cash (461,563); XNA (372,230); Cards (144,985); Cars (425)","Contains XNA/XAP placeholder (372,230 rows)"
+previous_application.csv,NAME_PRODUCT_TYPE,VARCHAR,Categorical / Text,1670214,1670214,0.0,3,False,,,,,,1063666,"XNA (1,063,666); x-sell (456,287); walk-in (150,261)","Contains XNA/XAP placeholder (1,063,666 rows)"
+previous_application.csv,CHANNEL_TYPE,VARCHAR,Categorical / Text,1670214,1670214,0.0,8,False,,,,,,0,"Credit and cash offices (719,968); Country-wide (494,690); Stone (212,083); Regional / Local (108,528); Contact center (71,297); AP+ (Cash loan) (57,046); Channel of corporate sales (6,150); Car dealer (452)",No issues flagged
+previous_application.csv,SELLERPLACE_AREA,BIGINT,Numeric,1670214,1670214,0.0,2097,False,-1,4000000,762675,60523,0,,,No issues flagged
+previous_application.csv,NAME_SELLER_INDUSTRY,VARCHAR,Categorical / Text,1670214,1670214,0.0,11,False,,,,,,855720,"XNA (855,720); Consumer electronics (398,265); Connectivity (276,029); Furniture (57,849); Construction (29,781); Clothing (23,949); Industry (19,194); Auto technology (4,990); Jewelry (2,709); MLM partners (1,215); Tourism (513)","Contains XNA/XAP placeholder (855,720 rows)"
+previous_application.csv,CNT_PAYMENT,DOUBLE,Numeric,1670214,1297984,22.2864,49,False,0.0,84.0,0,144985,0,,,No issues flagged
+previous_application.csv,NAME_YIELD_GROUP,VARCHAR,Categorical / Text,1670214,1670214,0.0,5,False,,,,,,517215,"XNA (517,215); middle (385,532); high (353,331); low_normal (322,095); low_action (92,041)","Contains XNA/XAP placeholder (517,215 rows)"
+previous_application.csv,PRODUCT_COMBINATION,VARCHAR,Categorical / Text,1670214,1669868,0.0207,17,False,,,,,,0,"Cash (285,990); POS household with interest (263,622); POS mobile with interest (220,670); Cash X-Sell: middle (143,883); Cash X-Sell: low (130,248); Card Street (112,582); POS industry with interest (98,833); POS household without interest (82,908); Card X-Sell (80,582); Cash Street: high (59,639); Cash X-Sell: high (59,301); Cash Street: middle (34,658); Cash Street: low (33,834); POS mobile without interest (24,082); POS other with interest (23,879); POS industry without interest (12,602); POS others without interest (2,555)",No issues flagged
+previous_application.csv,DAYS_FIRST_DRAWING,DOUBLE,Relative Time Offset,1670214,997149,40.2981,2838,False,-2922.0,365243.0,62705,0,934444,,,"Contains 365243 sentinel (934,444 rows); Relative day/month offset (not calendar date)"
+previous_application.csv,DAYS_FIRST_DUE,DOUBLE,Relative Time Offset,1670214,997149,40.2981,2892,False,-2892.0,365243.0,956504,0,40645,,,"Contains 365243 sentinel (40,645 rows); Relative day/month offset (not calendar date)"
+previous_application.csv,DAYS_LAST_DUE_1ST_VERSION,DOUBLE,Relative Time Offset,1670214,997149,40.2981,4605,False,-2801.0,365243.0,678188,705,93864,,,"Contains 365243 sentinel (93,864 rows); Relative day/month offset (not calendar date)"
+previous_application.csv,DAYS_LAST_DUE,DOUBLE,Relative Time Offset,1670214,997149,40.2981,2873,False,-2889.0,365243.0,785928,0,211221,,,"Contains 365243 sentinel (211,221 rows); Relative day/month offset (not calendar date)"
+previous_application.csv,DAYS_TERMINATION,DOUBLE,Relative Time Offset,1670214,997149,40.2981,2830,False,-2874.0,365243.0,771236,0,225913,,,"Contains 365243 sentinel (225,913 rows); Relative day/month offset (not calendar date)"
+previous_application.csv,NFLAG_INSURED_ON_APPROVAL,DOUBLE,Binary / Low-Cardinality Numeric,1670214,997149,40.2981,2,False,0.0,1.0,0,665527,0,,,No issues flagged
+sample_submission.csv,SK_ID_CURR,BIGINT,Identifier (Key),48744,48744,0.0,48744,False,100001,456250,0,0,,,,No issues flagged
+sample_submission.csv,TARGET,DOUBLE,Target Variable,48744,48744,0.0,1,True,0.5,0.5,0,0,0,,,Constant or all-null column

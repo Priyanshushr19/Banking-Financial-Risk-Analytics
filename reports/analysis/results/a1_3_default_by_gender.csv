@@ -1,0 +1,4 @@
+gender_group,applicant_count,share_of_applicants_pct,default_count,default_rate_pct,diff_from_baseline_pp
+F,202448,65.8344,14170.0,7.0,-1.07
+M,105059,34.1643,10655.0,10.14,2.07
+Missing / Placeholder (XNA),4,0.0013,0.0,0.0,-8.07

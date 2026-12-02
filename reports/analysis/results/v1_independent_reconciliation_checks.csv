@@ -1,0 +1,8 @@
+check_name,row_count,distinct_curr,total_defaults,status
+fact_applications_total,307511,307511,24825.0,PASS
+vw_application_risk_overview,307511,307511,24825.0,PASS
+vw_borrower_credit_profile,307511,307511,24825.0,PASS
+vw_repayment_behavior,307511,307511,24825.0,PASS
+vw_credit_exposure,307511,307511,24825.0,PASS
+vw_borrower_risk_segments,307511,307511,24825.0,PASS
+strict_pre_app_bureau_sum_matches_agg_table,1464821,263475,1464821.0,PASS

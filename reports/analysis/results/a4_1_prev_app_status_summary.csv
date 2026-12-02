@@ -1,0 +1,5 @@
+prev_contract_status,prev_application_rows,share_of_prev_apps_pct,distinct_applicants,total_requested_amount,total_granted_amount,avg_requested_amount,avg_granted_amount,avg_granted_to_requested_ratio,distinct_applicant_current_target_pct
+Approved,886099,62.68,290065,159054058710.36,178660046953.35,179499.2,201625.61,1.0208,8.19
+Canceled,259441,18.35,110726,6036619034.16,6430170526.56,23267.79,24784.71,1.0719,8.65
+Refused,245390,17.36,100294,81063395859.645,90907195369.455,330345.15,370460.07,1.0669,10.32
+Unused offer,22771,1.61,19033,1587970068.57,1588358697.57,69736.51,69753.58,1.0001,8.18

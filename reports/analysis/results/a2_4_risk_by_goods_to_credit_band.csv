@@ -1,0 +1,6 @@
+goods_to_credit_band,applicant_count,share_pct,default_count,default_rate_pct,diff_from_baseline_pp
+Credit >> Goods (<0.85),90898,29.56,9859.0,10.85,2.77
+Missing Goods Price,278,0.09,21.0,7.55,-0.52
+Credit > Goods (0.85-1.00),107865,35.08,7627.0,7.07,-1.0
+Exact Parity (~1.00),108210,35.19,7305.0,6.75,-1.32
+Down Payment / Goods > Credit (>1.00),260,0.08,13.0,5.0,-3.07

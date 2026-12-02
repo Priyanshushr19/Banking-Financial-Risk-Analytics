@@ -1,0 +1,6 @@
+repayment_behavior_tier,applicant_count,share_of_portfolio_pct,default_count,default_rate_pct,diff_from_baseline_pp
+Severe / Unpaid Delinquency,9647,3.14,1061.0,11.0,2.93
+Moderate Late History,79136,25.73,8488.0,10.73,2.65
+Minor Late History,67225,21.86,5133.0,7.64,-0.44
+Clean On-Time History,136068,44.25,9252.0,6.8,-1.27
+No Internal Repayment History,15435,5.02,891.0,5.77,-2.3

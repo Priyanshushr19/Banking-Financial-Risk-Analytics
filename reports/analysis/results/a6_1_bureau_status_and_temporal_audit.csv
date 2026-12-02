@@ -1,0 +1,5 @@
+credit_status,strict_pre_app_accounts,excluded_temporal_accounts,distinct_borrowers_strict,strict_null_debt_accounts,strict_invalid_sum_accounts,total_credit_sum_strict,total_debt_nonneg_strict,total_overdue_strict,total_limit_strict
+Closed,917578,155,230157,154657,24665,224577066870.495,2149019738.82,2869299.765,846327365.82
+Active,541570,349,217097,65266,31235,284483897642.007,166026845182.419,51377872.68,5359020640.722
+Sold,5653,0,5226,3108,28,6019791980.31,517361312.115,3530529.0,3488491.53
+Bad debt,20,0,20,6,0,3038677.29,481933.35,962178.57,-72982.35

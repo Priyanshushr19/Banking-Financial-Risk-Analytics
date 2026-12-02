@@ -1,0 +1,13 @@
+object_name,object_type,row_count,column_count,count_query_ms,status
+fact_applications,BASE TABLE,307511,133,10.93,PASS
+fact_bureau_accounts,BASE TABLE,1465325,29,3.01,PASS
+fact_previous_applications,BASE TABLE,1413701,44,3.06,PASS
+agg_bureau_behavior,BASE TABLE,263475,26,2.43,PASS
+agg_installment_behavior,BASE TABLE,291643,24,3.5,PASS
+agg_pos_behavior,BASE TABLE,289444,16,2.48,PASS
+agg_credit_card_behavior,BASE TABLE,86905,21,2.19,PASS
+vw_application_risk_overview,VIEW,307511,37,4.95,PASS
+vw_borrower_credit_profile,VIEW,307511,40,131.17,PASS
+vw_repayment_behavior,VIEW,307511,42,84.42,PASS
+vw_credit_exposure,VIEW,307511,29,83.75,PASS
+vw_borrower_risk_segments,VIEW,307511,17,121.71,PASS

@@ -1,0 +1,9 @@
+check,status,detail
+Reconcile total applicants & TARGET vs Phase 3,PASS,"rows=307,511, unique_id=307,511, defaults=24,825"
+Unique SK_ID_CURR & 0 orphans in inst,PASS,"dups=0, orphans=0"
+Unique SK_ID_CURR & 0 orphans in pos,PASS,"dups=0, orphans=0"
+Unique SK_ID_CURR & 0 orphans in cc,PASS,"dups=0, orphans=0"
+Unique SK_ID_CURR & 0 orphans in bur,PASS,"dups=0, orphans=0"
+SQL vs Python exact match on Findings 2-6,PASS,"compared=61 segments, mismatches=0"
+"ExtScore deciles total scored = 307,339",PASS,"sum across 10 deciles = 307,339"
+"BH-FDR p-values bounded in [0, 1]",PASS,"cat_tests=13, num_tests=18"

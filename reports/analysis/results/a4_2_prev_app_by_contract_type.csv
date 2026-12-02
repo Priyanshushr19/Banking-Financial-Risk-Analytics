@@ -1,0 +1,5 @@
+prev_contract_type,prev_application_rows,distinct_applicants,approved_count,refused_count,canceled_count,unused_offer_count,approval_rate_pct,refusal_rate_pct,avg_requested_amount,avg_granted_amount,avg_granted_to_requested_ratio
+Cash loans,626764,171382,266381.0,139568.0,220383.0,432.0,42.5,22.27,278053.83,307652.07,1.1199
+Consumer loans,625256,269023,537310.0,64282.0,1329.0,22335.0,85.93,10.28,92660.6,90394.19,0.9754
+Revolving loans,161368,104059,82408.0,41511.0,37445.0,4.0,51.07,25.72,96247.8,175011.12,1.0086
+Missing / Placeholder (XNA),313,284,0.0,29.0,284.0,0.0,0.0,9.27,0.0,0.0,

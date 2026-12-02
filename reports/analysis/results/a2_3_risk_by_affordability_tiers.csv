@@ -1,0 +1,10 @@
+dimension,affordability_tier,applicant_count,share_pct,default_count,default_rate_pct,diff_from_baseline_pp
+ANNUITY_TO_INCOME,Elevated Burden (20-30%),73968,24.05,6481.0,8.76,0.69
+ANNUITY_TO_INCOME,High Burden (30%+),31434,10.22,2562.0,8.15,0.08
+ANNUITY_TO_INCOME,Moderate Burden (12-20%),117661,38.26,9593.0,8.15,0.08
+ANNUITY_TO_INCOME,Low Burden (<12%),84436,27.46,6189.0,7.33,-0.74
+ANNUITY_TO_INCOME,Missing Annuity / Income,12,0.0,0.0,0.0,-8.07
+CREDIT_TO_INCOME,Moderate (2.0-4.0x Income),116620,37.92,10223.0,8.77,0.69
+CREDIT_TO_INCOME,Elevated (4.0-6.0x Income),63756,20.73,5228.0,8.2,0.13
+CREDIT_TO_INCOME,Low (<2.0x Income),71036,23.1,5317.0,7.48,-0.59
+CREDIT_TO_INCOME,High (6.0x+ Income),56099,18.24,4057.0,7.23,-0.84

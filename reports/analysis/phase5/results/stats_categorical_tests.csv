@@ -1,0 +1,14 @@
+feature,n_applicants,categories,dof,chi2_stat,raw_p_value,monte_carlo_p_value,min_expected_cell,pct_cells_expected_lt5,cochran_rule_met,cramers_v,effect_size_label,assumption_note,bh_adjusted_p_value,significant_at_fdr_0_05
+NAME_CONTRACT_TYPE,307511,2,1,293.5368,8.432004662710373e-66,,2363.6591,0.0,True,0.030896,Small (0.03-0.10),Chi-square assumptions satisfied,1.0891339356000899e-65,True
+CODE_GENDER,307511,3,2,920.7913,1.1290217848908289e-200,0.0004997501249375312,0.3229,33.33,False,0.054721,Small (0.03-0.10),"Sparse expected cells (min=0.32, 33.3% < 5); verified via 2k Monte Carlo test",1.944426407311983e-200,True
+NAME_INCOME_TYPE,307511,8,7,1253.4708,1.9281456056861122e-266,0.0004997501249375312,0.4036,31.25,False,0.063845,Small (0.03-0.10),"Sparse expected cells (min=0.40, 31.2% < 5); verified via 2k Monte Carlo test",4.269465269733534e-266,True
+NAME_EDUCATION_TYPE,307511,5,4,1019.2132,2.4476812052198174e-219,,13.2395,0.0,True,0.057571,Small (0.03-0.10),Chi-square assumptions satisfied,4.46341866834202e-219,True
+NAME_FAMILY_STATUS,307511,6,5,504.6941,7.744841561414037e-107,0.0004997501249375312,0.1615,16.67,False,0.040512,Small (0.03-0.10),"Sparse expected cells (min=0.16, 16.7% < 5); verified via 2k Monte Carlo test",1.143286135256358e-106,True
+NAME_HOUSING_TYPE,307511,6,5,420.5562,1.0990890032617707e-88,,90.5777,0.0,True,0.036981,Small (0.03-0.10),Chi-square assumptions satisfied,1.5487163227779496e-88,True
+OCCUPATION_TYPE,307511,19,18,1975.0828,0.0,,42.4634,0.0,True,0.080142,Small (0.03-0.10),Chi-square assumptions satisfied,0.0,True
+ORGANIZATION_TYPE,307511,58,57,1609.2406,5.224541090299579e-299,,1.9375,1.72,True,0.07234,Small (0.03-0.10),Chi-square assumptions satisfied,1.3496731149940578e-298,True
+external_score_band,307511,5,4,14259.2623,0.0,,13.8854,0.0,True,0.215337,Moderate (0.10-0.25),Chi-square assumptions satisfied,0.0,True
+bureau_leverage_band,307511,7,6,2297.1924,0.0,,469.5995,0.0,True,0.086431,Small (0.03-0.10),Chi-square assumptions satisfied,0.0,True
+repayment_behavior_tier,307511,5,4,1286.4265,2.9178892039749563e-277,,778.7909,0.0,True,0.064679,Small (0.03-0.10),Chi-square assumptions satisfied,6.958043486401818e-277,True
+income_tier,307511,4,3,196.1575,2.8534598439705543e-42,,2183.3109,0.0,True,0.025256,Negligible (<0.03),Chi-square assumptions satisfied,3.5382902065234874e-42,True
+prior_outcome_profile,307511,5,4,1041.5029,3.6140296622825874e-224,,31.7264,0.0,True,0.058197,Small (0.03-0.10),Chi-square assumptions satisfied,7.002182470672513e-224,True

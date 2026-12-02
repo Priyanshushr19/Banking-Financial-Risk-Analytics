@@ -1,0 +1,22 @@
+# DuckDB databases & WAL/temp files (exceeds GitHub 100 MB limit; rebuild via src/database/build_database.py)
+data/database/*.duckdb
+data/database/*.duckdb.*
+
+# Approved intermediate processed Parquets (rebuild via src/cleaning/run_phase2.py)
+data/processed/*.parquet
+
+# Bundled zip archives (contents are already tracked in Phase6_Dashboard_Export/ and reports/database/julius_verification/)
+*.zip
+
+# Python & Notebook caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+test_name,segment,applicant_count,share_pct,default_count,default_rate_pct,query_ms,partition_reconciled_307511,status
+1_TARGET_Distribution,0,282686,91.93,0,0.0,12.79,True,PASS
+1_TARGET_Distribution,1,24825,8.07,24825,100.0,12.79,True,PASS
+2_Contract_Type,Cash loans,278232,90.48,23221,8.35,12.44,True,PASS
+2_Contract_Type,Revolving loans,29279,9.52,1604,5.48,12.44,True,PASS
+3_Income_Groups_via_CASE,Low (<100K),63698,20.71,5225,8.2,24.23,True,PASS
+3_Income_Groups_via_CASE,Lower-Mid (100K-175K),126254,41.06,10872,8.61,24.23,True,PASS
+3_Income_Groups_via_CASE,Upper-Mid (175K-275K),90514,29.43,7069,7.81,24.23,True,PASS
+3_Income_Groups_via_CASE,High (275K+),27045,8.79,1659,6.13,24.23,True,PASS
+4_Education_Groups,Lower secondary,3816,1.24,417,10.93,11.24,True,PASS
+4_Education_Groups,Secondary / secondary special,218391,71.02,19524,8.94,11.24,True,PASS
+4_Education_Groups,Incomplete higher,10277,3.34,872,8.48,11.24,True,PASS
+4_Education_Groups,Higher education,74863,24.34,4009,5.36,11.24,True,PASS
+4_Education_Groups,Academic degree,164,0.05,3,1.83,11.24,True,PASS
+5_Age_Groups_via_CASE,Under 25,12213,3.97,1500,12.28,26.94,True,PASS
+5_Age_Groups_via_CASE,25-34,72394,23.54,7721,10.67,26.94,True,PASS
+5_Age_Groups_via_CASE,35-44,84295,27.41,7086,8.41,26.94,True,PASS
+5_Age_Groups_via_CASE,45-54,70169,22.82,4947,7.05,26.94,True,PASS
+5_Age_Groups_via_CASE,55+,68440,22.26,3571,5.22,26.94,True,PASS

@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0.0",
+  "source_database": "data/database/credit_risk.duckdb",
+  "primary_applicant_key": "SK_ID_CURR",
+  "aliases": {
+    "installment_behavior_tier": {
+      "canonical_column": "repayment_behavior_tier",
+      "status": "reused_no_duplicate",
+      "verification_result": "Verified 1:1 identical across all 307,511 applicants between vw_borrower_risk_segments.repayment_behavior_tier and Phase 5 CCUtil_x_InstallmentTier logic (combines agg_installment_behavior and agg_pos_behavior)."
+    }
+  },
+  "segments": {
+    "age_band": {
+      "source": "vw_borrower_risk_segments.age_band",
+      "input_column": "AGE_YEARS",
+      "eligible_population": 307511,
+      "rules": [
+        {
+          "label": "Under 25",
+          "condition": "AGE_YEARS < 25"
+        },
+        {
+          "label": "25-34",
+          "condition": "25 <= AGE_YEARS < 35"
+        },
+        {
+          "label": "35-44",
+          "condition": "35 <= AGE_YEARS < 45"
+        },
+        {
+          "label": "45-54",
+          "condition": "45 <= AGE_YEARS < 55"
+        },
+        {
+          "label": "55+",
+          "condition": "AGE_YEARS >= 55"
+        }
+      ],
+      "null_handling": "No missing AGE_YEARS in labeled training cohort."
+    },
+    "income_tier": {
+      "source": "vw_borrower_risk_segments.income_tier",
+      "input_column": "AMT_INCOME_TOTAL",
+      "eligible_population": 307511,
+      "rules": [
+        {
+          "label": "Low (<100K)",
+          "condition": "AMT_INCOME_TOTAL < 100000"
+        },
+        {
+          "label": "Lower-Mid (100K-175K)",
+          "condition": "100000 <= AMT_INCOME_TOTAL < 175000"
+        },
+        {
+          "label": "Upper-Mid (175K-275K)",
+          "condition": "175000 <= AMT_INCOME_TOTAL < 275000"
+        },
+        {
+          "label": "High (275K+)",
+          "condition": "AMT_INCOME_TOTAL >= 275000"
+        }
+      ],
+      "null_handling": "No missing AMT_INCOME_TOTAL in labeled training cohort."
+    },
+    "external_score_band": {
+      "source": "vw_borrower_risk_segments.external_score_band",
+      "input_column": "EXT_SOURCE_MEAN",
+      "eligible_population": 307511,
+      "rules": [
+        {
+          "label": "Missing External Score",
+          "condition": "EXT_SOURCE_MEAN IS NULL"
+        },
+        {
+          "label": "High Risk (<0.30)",
+          "condition": "EXT_SOURCE_MEAN < 0.30"
+        },
+        {
+          "label": "Medium-High (0.30-0.50)",
+          "condition": "0.30 <= EXT_SOURCE_MEAN < 0.50"
+        },
+        {
+          "label": "Medium-Low (0.50-0.65)",
+          "condition": "0.50 <= EXT_SOURCE_MEAN < 0.65"
+        },
+        {
+          "label": "Low Risk (0.65+)",
+          "condition": "EXT_SOURCE_MEAN >= 0.65"
+        }
+      ],
+      "phase5_display_alias": {
+        "Missing External Score": "Missing Score"
+      }
+    },
+    "external_score_decile": {
+      "source": "Derived via Phase 4 A8_2 NTILE(10)",
+      "input_column": "EXT_SOURCE_MEAN",
+      "eligible_population": 307339,
+      "missing_population": 172,
+      "ordering": "ORDER BY EXT_SOURCE_MEAN ASC, SK_ID_CURR ASC",
+      "tie_handling": "Exact score ties exist at decile boundaries 4|5, 6|7, 7|8, and 9|10. Deterministic tie-breaker SK_ID_CURR ASC exactly reproduces Phase 4 A8_2 (30,734 in Deciles 1-9; 30,733 in Decile 10). Phase 5 pandas qcut(10) keeps identical scores together in the same bin, shifting boundary counts by 1-2 rows in middle/upper deciles while preserving identical default counts.",
+      "null_handling": "NULL preserved for 172 applicants with zero non-null EXT_SOURCE_* scores."
+    },
+    "bureau_leverage_band": {
+      "source": "vw_borrower_risk_segments.bureau_leverage_band",
+      "input_columns": [
+        "has_bureau_history",
+        "bureau_active_credits",
+        "bureau_active_debt_to_credit_ratio"
+      ],
+      "eligible_population": 307511,
+      "rules": [
+        {
+          "label": "No Bureau History",
+          "condition": "agg_bureau_behavior.SK_ID_CURR IS NULL"
+        },
+        {
+          "label": "No Active Bureau Credits",
+          "condition": "bureau_active_credits = 0"
+        },
+        {
+          "label": "Active Bureau Incomplete Data",
+          "condition": "bureau_active_credits > 0 AND bureau_active_debt_to_credit_ratio IS NULL"
+        },
+        {
+          "label": "Low Active Leverage (<25%)",
+          "condition": "bureau_active_debt_to_credit_ratio < 0.25"
+        },
+        {
+          "label": "Moderate Active Leverage (25-60%)",
+          "condition": "0.25 <= bureau_active_debt_to_credit_ratio < 0.60"
+        },
+        {
+          "label": "High Active Leverage (60-100%)",
+          "condition": "0.60 <= bureau_active_debt_to_credit_ratio <= 1.00"
+        },
+        {
+          "label": "Over-Leveraged (>100%)",
+          "condition": "bureau_active_debt_to_credit_ratio > 1.00"
+        }
+      ],
+      "phase5_display_alias": {
+        "No Bureau History": "No Bureau",
+        "No Active Bureau Credits": "No Active",
+        "Active Bureau Incomplete Data": "Active Incomplete",
+        "Low Active Leverage (<25%)": "Low (<25%)",
+        "Moderate Active Leverage (25-60%)": "Moderate (25-60%)",
+        "High Active Leverage (60-100%)": "High (60-100%)",
+        "Over-Leveraged (>100%)": "Over-Leveraged (>100%)"
+      }
+    },
+    "repayment_behavior_tier": {
+      "source": "vw_borrower_risk_segments.repayment_behavior_tier",
+      "alias": "installment_behavior_tier",
+      "input_columns": [
+        "unpaid_or_missing_installments_count",
+        "partially_paid_installments_count",
+        "pos_maximum_dpd",
+        "late_payment_rate",
+        "pos_delinquency_rate",
+        "late_installment_count",
+        "delinquent_record_count"
+      ],
+      "eligible_population": 307511,
+      "rules": [
+        {
+          "label": "No Internal Repayment History",
+          "condition": "no installment history AND no POS history"
+        },
+        {
+          "label": "Severe / Unpaid Delinquency",
+          "condition": "unpaid_or_missing > 0 OR partially_paid > 0 OR pos_maximum_dpd > 30"
+        },
+        {
+          "label": "Moderate Late History",
+          "condition": "late_payment_rate >= 0.10 OR pos_delinquency_rate > 0.05"
+        },
+        {
+          "label": "Minor Late History",
+          "condition": "late_installment_count > 0 OR pos delinquent_record_count > 0"
+        },
+        {
+          "label": "Clean On-Time History",
+          "condition": "All other applicants with installment or POS history"
+        }
+      ],
+      "phase5_display_alias": {
+        "No Internal Repayment History": "No Internal History",
+        "Severe / Unpaid Delinquency": "Severe / Unpaid",
+        "Moderate Late History": "Moderate Late",
+        "Minor Late History": "Minor Late",
+        "Clean On-Time History": "Clean On-Time"
+      }
+    },
+    "previous_outcome_profile": {
+      "source": "Phase 5 Approved Methodology (reconciled 1:1 with Phase 4 A4_3)",
+      "input_columns": [
+        "has_prev_app_history",
+        "prev_approved_count",
+        "prev_refused_count"
+      ],
+      "eligible_population": 307511,
+      "rules": [
+        {
+          "label": "No Prior Apps",
+          "condition": "has_prev_app_history = 0"
+        },
+        {
+          "label": "Refused Only",
+          "condition": "prev_refused_count > 0 AND prev_approved_count = 0"
+        },
+        {
+          "label": "Mixed Approved+Refused",
+          "condition": "prev_refused_count > 0 AND prev_approved_count > 0"
+        },
+        {
+          "label": "Approved Only",
+          "condition": "prev_approved_count > 0 AND prev_refused_count = 0 (may include canceled/unused)"
+        },
+        {
+          "label": "Canceled/Unused Only",
+          "condition": "prev_approved_count = 0 AND prev_refused_count = 0"
+        }
+      ]
+    },
+    "credit_to_income_tier": {
+      "source": "Phase 4 A2_5 / A7_1 & Phase 5 Income_x_Affordability",
+      "input_column": "CREDIT_TO_INCOME_RATIO",
+      "eligible_population": 307511,
+      "rules": [
+        {
+          "label": "Missing",
+          "condition": "CREDIT_TO_INCOME_RATIO IS NULL"
+        },
+        {
+          "label": "Low (<2.0x)",
+          "condition": "CREDIT_TO_INCOME_RATIO < 2.0"
+        },
+        {
+          "label": "Moderate (2.0-4.0x)",
+          "condition": "2.0 <= CREDIT_TO_INCOME_RATIO < 4.0"
+        },
+        {
+          "label": "Elevated (4.0-6.0x)",
+          "condition": "4.0 <= CREDIT_TO_INCOME_RATIO < 6.0"
+        },
+        {
+          "label": "High (6.0x+)",
+          "condition": "CREDIT_TO_INCOME_RATIO >= 6.0"
+        }
+      ]
+    },
+    "annuity_to_income_tier": {
+      "source": "Phase 4 A2_3 ati_band",
+      "input_column": "ANNUITY_TO_INCOME_RATIO",
+      "eligible_population": 307511,
+      "rules": [
+        {
+          "label": "Missing Annuity / Income",
+          "condition": "ANNUITY_TO_INCOME_RATIO IS NULL (n=12)"
+        },
+        {
+          "label": "Low Burden (<12%)",
+          "condition": "ANNUITY_TO_INCOME_RATIO < 0.12"
+        },
+        {
+          "label": "Moderate Burden (12-20%)",
+          "condition": "0.12 <= ANNUITY_TO_INCOME_RATIO < 0.20"
+        },
+        {
+          "label": "Elevated Burden (20-30%)",
+          "condition": "0.20 <= ANNUITY_TO_INCOME_RATIO < 0.30"
+        },
+        {
+          "label": "High Burden (30%+)",
+          "condition": "ANNUITY_TO_INCOME_RATIO >= 0.30"
+        }
+      ]
+    },
+    "active_credit_count_band": {
+      "source": "Phase 4 A6_3 active_accounts_band (strict pre-application)",
+      "input_columns": [
+        "bureau_total_credits",
+        "bureau_active_credits"
+      ],
+      "eligible_population": 307511,
+      "rules": [
+        {
+          "label": "No Pre-App Bureau History",
+          "condition": "bureau_total_credits IS NULL"
+        },
+        {
+          "label": "0 Active Credits (Closed/Other Only)",
+          "condition": "bureau_active_credits = 0"
+        },
+        {
+          "label": "1 Active Credit",
+          "condition": "bureau_active_credits = 1"
+        },
+        {
+          "label": "2-3 Active Credits",
+          "condition": "2 <= bureau_active_credits <= 3"
+        },
+        {
+          "label": "4-5 Active Credits",
+          "condition": "4 <= bureau_active_credits <= 5"
+        },
+        {
+          "label": "6+ Active Credits",
+          "condition": "bureau_active_credits >= 6"
+        }
+      ],
+      "phase5_display_alias": {
+        "No Pre-App Bureau History": "No Bureau",
+        "0 Active Credits (Closed/Other Only)": "0 Active",
+        "1 Active Credit": "1 Active",
+        "2-3 Active Credits": "2-3 Active",
+        "4-5 Active Credits": "4-5 Active",
+        "6+ Active Credits": "6+ Active"
+      }
+    },
+    "cc_utilization_band": {
+      "source": "Phase 4 A5_3 cc_util_band",
+      "input_columns": [
+        "total_cc_months",
+        "cc_avg_utilization"
+      ],
+      "eligible_population": 307511,
+      "rules": [
+        {
+          "label": "No Credit Card History",
+          "condition": "total_cc_months IS NULL"
+        },
+        {
+          "label": "Cardholder - No Valid Positive Limit",
+          "condition": "total_cc_months IS NOT NULL AND cc_avg_utilization IS NULL"
+        },
+        {
+          "label": "Negative Balance / Credit (<0%)",
+          "condition": "cc_avg_utilization < 0.0"
+        },
+        {
+          "label": "Very Low Utilization (0-10%)",
+          "condition": "0.0 <= cc_avg_utilization < 0.10"
+        },
+        {
+          "label": "Low Utilization (10-30%)",
+          "condition": "0.10 <= cc_avg_utilization < 0.30"
+        },
+        {
+          "label": "Moderate Utilization (30-60%)",
+          "condition": "0.30 <= cc_avg_utilization < 0.60"
+        },
+        {
+          "label": "High Utilization (60-100%)",
+          "condition": "0.60 <= cc_avg_utilization <= 1.00"
+        },
+        {
+          "label": "Over-Limit Utilization (>100%)",
+          "condition": "cc_avg_utilization > 1.00"
+        }
+      ],
+      "phase5_interaction_rollup": {
+        "No Credit Card History": "No CC",
+        "Cardholder - No Valid Positive Limit": "CC No Valid Limit",
+        "Negative Balance / Credit (<0%)": "Low (<30%)",
+        "Very Low Utilization (0-10%)": "Low (<30%)",
+        "Low Utilization (10-30%)": "Low (<30%)",
+        "Moderate Utilization (30-60%)": "Moderate (30-60%)",
+        "High Utilization (60-100%)": "High (60-100%)",
+        "Over-Limit Utilization (>100%)": "Over-Limit (>100%)"
+      }
+    }
+  }
+}

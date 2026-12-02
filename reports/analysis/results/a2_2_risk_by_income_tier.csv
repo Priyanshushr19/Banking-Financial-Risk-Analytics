@@ -1,0 +1,5 @@
+income_tier,applicant_count,share_of_applicants_pct,default_count,default_rate_pct,diff_from_baseline_pp,avg_credit_amount,avg_credit_to_income
+Low (<100K),63698,20.71,5225.0,8.2,0.13,387216.15,5.07
+Lower-Mid (100K-175K),126254,41.06,10872.0,8.61,0.54,544378.21,4.09
+Upper-Mid (175K-275K),90514,29.43,7069.0,7.81,-0.26,721728.54,3.41
+High (275K+),27045,8.79,1659.0,6.13,-1.94,942345.25,2.56

@@ -1,0 +1,9 @@
+view_name,check_name,expected_value,actual_value,status
+vw_application_risk_overview,Total rows,307511,307511,PASS
+vw_application_risk_overview,Unique SK_ID_CURR,307511,307511,PASS
+vw_application_risk_overview,Duplicate applicant IDs,0,0,PASS
+vw_application_risk_overview,NULL SK_ID_CURR count,0,0,PASS
+vw_application_risk_overview,TARGET = 0 count,282686,282686,PASS
+vw_application_risk_overview,TARGET = 1 count,24825,24825,PASS
+vw_application_risk_overview,TARGET NULL count,0,0,PASS
+vw_application_risk_overview,TARGET unexpected non-binary count,0,0,PASS

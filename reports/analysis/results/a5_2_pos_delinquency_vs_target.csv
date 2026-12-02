@@ -1,0 +1,7 @@
+pos_dpd_band,applicant_count,share_of_portfolio_pct,default_count,default_rate_pct,diff_from_baseline_pp,avg_pos_delinquent_months_pct,avg_max_dpd_with_tolerance
+Elevated DPD (31-90 days),2532,0.82,289.0,11.41,3.34,16.37,12.94
+Moderate DPD (16-30 days),9687,3.15,997.0,10.29,2.22,8.88,9.26
+Mild DPD (1-15 days),37822,12.3,3818.0,10.09,2.02,8.0,4.56
+Severe DPD (91+ days),4642,1.51,395.0,8.51,0.44,42.29,28.04
+Zero POS Delinquency (0 DPD),234761,76.34,18122.0,7.72,-0.35,0.0,0.0
+No POS History,18067,5.88,1204.0,6.66,-1.41,,

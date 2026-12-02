@@ -1,0 +1,59 @@
+organization_type,applicant_count,share_of_applicants_pct,default_count,default_rate_pct,diff_from_baseline_pp
+Transport: type 3,1187,0.39,187.0,15.75,7.68
+Industry: type 13,67,0.02,9.0,13.43,5.36
+Industry: type 8,24,0.01,3.0,12.5,4.43
+Restaurant,1811,0.59,212.0,11.71,3.63
+Construction,6721,2.19,785.0,11.68,3.61
+Cleaning,260,0.08,29.0,11.15,3.08
+Industry: type 1,1039,0.34,115.0,11.07,3.0
+Industry: type 3,3278,1.07,348.0,10.62,2.54
+Realtor,396,0.13,42.0,10.61,2.53
+Agriculture,2454,0.8,257.0,10.47,2.4
+Trade: type 3,3492,1.14,361.0,10.34,2.27
+Self-employed,38412,12.49,3908.0,10.17,2.1
+Industry: type 4,877,0.29,89.0,10.15,2.08
+Security,3247,1.06,324.0,9.98,1.91
+Trade: type 7,7831,2.55,740.0,9.45,1.38
+Business Entity Type 3,67992,22.11,6323.0,9.3,1.23
+Transport: type 4,5398,1.76,501.0,9.28,1.21
+Mobile,317,0.1,29.0,9.15,1.08
+Trade: type 1,348,0.11,31.0,8.91,0.84
+Industry: type 11,2704,0.88,234.0,8.65,0.58
+Business Entity Type 2,10553,3.43,900.0,8.53,0.46
+Postal,2157,0.7,182.0,8.44,0.36
+Advertising,429,0.14,35.0,8.16,0.09
+Business Entity Type 1,5984,1.95,487.0,8.14,0.07
+Industry: type 7,1307,0.43,105.0,8.03,-0.04
+Housing,2958,0.96,235.0,7.94,-0.13
+Legal Services,305,0.1,24.0,7.87,-0.2
+Transport: type 2,2204,0.72,172.0,7.8,-0.27
+Other,16683,5.43,1275.0,7.64,-0.43
+Telecom,577,0.19,44.0,7.63,-0.45
+Industry: type 2,458,0.15,33.0,7.21,-0.87
+Emergency,560,0.18,40.0,7.14,-0.93
+Industry: type 6,112,0.04,8.0,7.14,-0.93
+Kindergarten,6880,2.24,484.0,7.03,-1.04
+Trade: type 2,1900,0.62,133.0,7.0,-1.07
+Government,10404,3.38,726.0,6.98,-1.09
+Industry: type 5,599,0.19,41.0,6.84,-1.23
+Industry: type 9,3368,1.1,225.0,6.68,-1.39
+Electricity,950,0.31,63.0,6.63,-1.44
+Services,1575,0.51,104.0,6.6,-1.47
+Medicine,11193,3.64,737.0,6.58,-1.49
+Hotel,966,0.31,62.0,6.42,-1.65
+Industry: type 10,109,0.04,7.0,6.42,-1.65
+Trade: type 5,49,0.02,3.0,6.12,-1.95
+School,8893,2.89,526.0,5.91,-2.16
+Religion,85,0.03,5.0,5.88,-2.19
+Insurance,597,0.19,34.0,5.7,-2.38
+Culture,379,0.12,21.0,5.54,-2.53
+Missing / Placeholder (XNA),55374,18.01,2990.0,5.4,-2.67
+Bank,2507,0.82,130.0,5.19,-2.89
+Military,2634,0.86,135.0,5.13,-2.95
+Police,2341,0.76,117.0,5.0,-3.08
+University,1327,0.43,65.0,4.9,-3.17
+Security Ministries,1974,0.64,96.0,4.86,-3.21
+Trade: type 6,631,0.21,29.0,4.6,-3.48
+Transport: type 1,201,0.07,9.0,4.48,-3.6
+Industry: type 12,369,0.12,14.0,3.79,-4.28
+Trade: type 4,64,0.02,2.0,3.13,-4.95

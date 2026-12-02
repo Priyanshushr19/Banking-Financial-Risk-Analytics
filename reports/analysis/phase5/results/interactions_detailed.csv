@@ -1,0 +1,109 @@
+interaction_name,dim1_value,dim2_value,applicant_count,default_count,default_rate_pct,diff_from_baseline_pp,wilson_95ci_low_pct,wilson_95ci_high_pct,eligible_population
+BureauLeverage_x_ActiveCount,Active Incomplete,6+ Active,11,2,18.18,10.11,5.1368,47.6981,217097
+BureauLeverage_x_ActiveCount,Over-Leveraged (>100%),6+ Active,222,40,18.02,9.95,13.52,23.604,217097
+BureauLeverage_x_ActiveCount,High (60-100%),6+ Active,7338,1217,16.58,8.51,15.7514,17.4534,217097
+BureauLeverage_x_ActiveCount,Over-Leveraged (>100%),2-3 Active,2158,330,15.29,7.22,13.8352,16.872,217097
+BureauLeverage_x_ActiveCount,Over-Leveraged (>100%),1 Active,2789,424,15.2,7.13,13.918,16.5829,217097
+BureauLeverage_x_ActiveCount,Over-Leveraged (>100%),4-5 Active,648,96,14.81,6.74,12.2872,17.7572,217097
+BureauLeverage_x_ActiveCount,High (60-100%),4-5 Active,19911,2345,11.78,3.71,11.337,12.2325,217097
+BureauLeverage_x_ActiveCount,High (60-100%),2-3 Active,52005,4828,9.28,1.21,9.0373,9.5362,217097
+BureauLeverage_x_ActiveCount,Moderate (25-60%),6+ Active,3968,353,8.9,0.83,8.0497,9.8222,217097
+BureauLeverage_x_ActiveCount,Active Incomplete,2-3 Active,3979,336,8.44,0.37,7.62,9.3489,217097
+BureauLeverage_x_ActiveCount,High (60-100%),1 Active,31820,2656,8.35,0.28,8.0481,8.6559,217097
+BureauLeverage_x_ActiveCount,Active Incomplete,4-5 Active,254,18,7.09,-0.98,4.5293,10.9226,217097
+BureauLeverage_x_ActiveCount,Low (<25%),6+ Active,996,65,6.53,-1.54,5.1531,8.2331,217097
+BureauLeverage_x_ActiveCount,Moderate (25-60%),4-5 Active,9873,643,6.51,-1.56,6.0427,7.0165,217097
+BureauLeverage_x_ActiveCount,Low (<25%),4-5 Active,3381,217,6.42,-1.65,5.6406,7.2948,217097
+BureauLeverage_x_ActiveCount,Active Incomplete,1 Active,9954,624,6.27,-1.8,5.8093,6.7621,217097
+BureauLeverage_x_ActiveCount,Moderate (25-60%),1 Active,11357,666,5.86,-2.21,5.4468,6.3114,217097
+BureauLeverage_x_ActiveCount,Moderate (25-60%),2-3 Active,23507,1256,5.34,-2.73,5.0628,5.6379,217097
+BureauLeverage_x_ActiveCount,Low (<25%),2-3 Active,14728,735,4.99,-3.08,4.6504,5.354,217097
+BureauLeverage_x_ActiveCount,Low (<25%),1 Active,18198,894,4.91,-3.16,4.608,5.2363,217097
+CCUtil_x_InstallmentTier,Over-Limit (>100%),Severe / Unpaid,50,19,38.0,29.93,25.8628,51.8496,86905
+CCUtil_x_InstallmentTier,High (60-100%),No Internal History,3,1,33.33,25.26,6.1492,79.234,86905
+CCUtil_x_InstallmentTier,Over-Limit (>100%),Moderate Late,444,115,25.9,17.83,22.0449,30.1703,86905
+CCUtil_x_InstallmentTier,Over-Limit (>100%),Minor Late,299,72,24.08,16.01,19.5823,29.2358,86905
+CCUtil_x_InstallmentTier,Over-Limit (>100%),Clean On-Time,211,50,23.7,15.63,18.4616,29.8724,86905
+CCUtil_x_InstallmentTier,High (60-100%),Severe / Unpaid,797,140,17.57,9.5,15.0814,20.3615,86905
+CCUtil_x_InstallmentTier,CC No Valid Limit,Severe / Unpaid,46,8,17.39,9.32,9.0858,30.7234,86905
+CCUtil_x_InstallmentTier,High (60-100%),Moderate Late,6393,998,15.61,7.54,14.7418,16.5212,86905
+CCUtil_x_InstallmentTier,CC No Valid Limit,Moderate Late,208,30,14.42,6.35,10.2935,19.843,86905
+CCUtil_x_InstallmentTier,High (60-100%),Clean On-Time,3891,550,14.14,6.07,13.0759,15.2652,86905
+CCUtil_x_InstallmentTier,CC No Valid Limit,Minor Late,208,28,13.46,5.39,9.4804,18.7678,86905
+CCUtil_x_InstallmentTier,High (60-100%),Minor Late,8990,1125,12.51,4.44,11.8459,13.2139,86905
+CCUtil_x_InstallmentTier,Moderate (30-60%),Severe / Unpaid,833,102,12.24,4.17,10.1905,14.6459,86905
+CCUtil_x_InstallmentTier,Moderate (30-60%),Moderate Late,4361,431,9.88,1.81,9.0323,10.8044,86905
+CCUtil_x_InstallmentTier,CC No Valid Limit,Clean On-Time,404,37,9.16,1.09,6.7175,12.3687,86905
+CCUtil_x_InstallmentTier,Moderate (30-60%),Minor Late,9529,807,8.47,0.4,7.9265,9.0448,86905
+CCUtil_x_InstallmentTier,Moderate (30-60%),Clean On-Time,4097,326,7.96,-0.11,7.1672,8.8257,86905
+CCUtil_x_InstallmentTier,Low (<30%),Moderate Late,10080,768,7.62,-0.45,7.1171,8.1533,86905
+CCUtil_x_InstallmentTier,Low (<30%),Severe / Unpaid,1777,129,7.26,-0.81,6.143,8.5602,86905
+CCUtil_x_InstallmentTier,Low (<30%),Minor Late,15435,878,5.69,-2.38,5.3339,6.0649,86905
+CCUtil_x_InstallmentTier,Low (<30%),Clean On-Time,18642,913,4.9,-3.17,4.5969,5.2167,86905
+CCUtil_x_InstallmentTier,Low (<30%),No Internal History,200,7,3.5,-4.57,1.7056,7.0471,86905
+CCUtil_x_InstallmentTier,CC No Valid Limit,No Internal History,3,0,0.0,-8.07,0.0,56.1497,86905
+CCUtil_x_InstallmentTier,Moderate (30-60%),No Internal History,4,0,0.0,-8.07,0.0,48.9891,86905
+ExternalScore_x_Repayment,High Risk (<0.30),Severe / Unpaid,1047,291,27.79,19.72,25.1651,30.5847,307511
+ExternalScore_x_Repayment,High Risk (<0.30),Moderate Late,9081,2394,26.36,18.29,25.4667,27.2788,307511
+ExternalScore_x_Repayment,High Risk (<0.30),Minor Late,5674,1243,21.91,13.84,20.8499,23.002,307511
+ExternalScore_x_Repayment,High Risk (<0.30),Clean On-Time,12629,2675,21.18,13.11,20.4776,21.9027,307511
+ExternalScore_x_Repayment,High Risk (<0.30),No Internal History,1248,264,21.15,13.08,18.9783,23.5064,307511
+ExternalScore_x_Repayment,Missing Score,Moderate Late,23,4,17.39,9.32,6.9787,37.1376,307511
+ExternalScore_x_Repayment,Medium-High (0.30-0.50),Severe / Unpaid,3408,469,13.76,5.69,12.6459,14.9592,307511
+ExternalScore_x_Repayment,Medium-High (0.30-0.50),Moderate Late,29971,3897,13.0,4.93,12.6265,13.3881,307511
+ExternalScore_x_Repayment,Missing Score,Clean On-Time,57,7,12.28,4.21,6.0781,23.2464,307511
+ExternalScore_x_Repayment,Medium-High (0.30-0.50),Minor Late,23049,2391,10.37,2.3,9.9865,10.7738,307511
+ExternalScore_x_Repayment,Medium-High (0.30-0.50),Clean On-Time,43897,4024,9.17,1.1,8.9005,9.4404,307511
+ExternalScore_x_Repayment,Medium-High (0.30-0.50),No Internal History,4781,387,8.09,0.02,7.3546,8.9017,307511
+ExternalScore_x_Repayment,Medium-Low (0.50-0.65),Severe / Unpaid,3616,243,6.72,-1.35,5.9492,7.583,307511
+ExternalScore_x_Repayment,Medium-Low (0.50-0.65),Moderate Late,28300,1768,6.25,-1.82,5.9713,6.5353,307511
+ExternalScore_x_Repayment,Medium-Low (0.50-0.65),Minor Late,25961,1191,4.59,-3.48,4.3398,4.8489,307511
+ExternalScore_x_Repayment,Missing Score,Minor Late,23,1,4.35,-3.72,0.7717,20.9912,307511
+ExternalScore_x_Repayment,Medium-Low (0.50-0.65),Clean On-Time,51766,2000,3.86,-4.21,3.7009,4.033,307511
+ExternalScore_x_Repayment,Low Risk (0.65+),Severe / Unpaid,1575,58,3.68,-4.39,2.8594,4.731,307511
+ExternalScore_x_Repayment,Low Risk (0.65+),Moderate Late,11761,425,3.61,-4.46,3.2912,3.9664,307511
+ExternalScore_x_Repayment,Medium-Low (0.50-0.65),No Internal History,5719,193,3.37,-4.7,2.9371,3.8749,307511
+ExternalScore_x_Repayment,Missing Score,No Internal History,68,2,2.94,-5.13,0.8103,10.1046,307511
+ExternalScore_x_Repayment,Low Risk (0.65+),Minor Late,12518,307,2.45,-5.62,2.1958,2.7384,307511
+ExternalScore_x_Repayment,Low Risk (0.65+),Clean On-Time,27719,546,1.97,-6.1,1.8127,2.1401,307511
+ExternalScore_x_Repayment,Low Risk (0.65+),No Internal History,3619,45,1.24,-6.83,0.9306,1.6597,307511
+ExternalScore_x_Repayment,Missing Score,Severe / Unpaid,1,0,0.0,-8.07,0.0,79.3451,307511
+Income_x_Affordability,Low (<100K),Elevated (4.0-6.0x),11445,1135,9.92,1.85,9.3828,10.4781,307511
+Income_x_Affordability,Lower-Mid (100K-175K),Moderate (2.0-4.0x),43483,4247,9.77,1.7,9.4915,10.0496,307511
+Income_x_Affordability,Lower-Mid (100K-175K),Elevated (4.0-6.0x),28514,2632,9.23,1.16,8.9001,9.572,307511
+Income_x_Affordability,Upper-Mid (175K-275K),Moderate (2.0-4.0x),36906,3356,9.09,1.02,8.8043,9.391,307511
+Income_x_Affordability,Low (<100K),High (6.0x+),19342,1673,8.65,0.58,8.2616,9.054,307511
+Income_x_Affordability,Upper-Mid (175K-275K),Low (<2.0x),23669,1890,7.99,-0.08,7.6466,8.3373,307511
+Income_x_Affordability,Low (<100K),Moderate (2.0-4.0x),24204,1917,7.92,-0.15,7.5866,8.2671,307511
+Income_x_Affordability,Lower-Mid (100K-175K),Low (<2.0x),27891,2155,7.73,-0.34,7.4189,8.0457,307511
+Income_x_Affordability,High (275K+),Low (<2.0x),10769,772,7.17,-0.9,6.6966,7.6714,307511
+Income_x_Affordability,Lower-Mid (100K-175K),High (6.0x+),26366,1838,6.97,-1.1,6.6699,7.2848,307511
+Income_x_Affordability,Upper-Mid (175K-275K),Elevated (4.0-6.0x),20208,1304,6.45,-1.62,6.1223,6.8,307511
+Income_x_Affordability,High (275K+),Moderate (2.0-4.0x),12027,703,5.85,-2.22,5.4398,6.2787,307511
+Income_x_Affordability,Low (<100K),Low (<2.0x),8707,500,5.74,-2.33,5.2731,6.251,307511
+Income_x_Affordability,Upper-Mid (175K-275K),High (6.0x+),9731,519,5.33,-2.74,4.9044,5.7978,307511
+Income_x_Affordability,High (275K+),Elevated (4.0-6.0x),3589,157,4.37,-3.7,3.7527,5.0938,307511
+Income_x_Affordability,High (275K+),High (6.0x+),660,27,4.09,-3.98,2.8265,5.8866,307511
+PrevOutcome_x_ExternalScore,Refused Only,High Risk (<0.30),48,14,29.17,21.1,18.2416,43.1793,307511
+PrevOutcome_x_ExternalScore,Canceled/Unused Only,High Risk (<0.30),26,7,26.92,18.85,13.7044,46.083,307511
+PrevOutcome_x_ExternalScore,Mixed Approved+Refused,High Risk (<0.30),11643,3086,26.51,18.44,25.7113,27.3145,307511
+PrevOutcome_x_ExternalScore,No Prior Apps,High Risk (<0.30),1340,281,20.97,12.9,18.875,23.2313,307511
+PrevOutcome_x_ExternalScore,Approved Only,High Risk (<0.30),16622,3479,20.93,12.86,20.3184,21.5552,307511
+PrevOutcome_x_ExternalScore,Mixed Approved+Refused,Missing Score,19,3,15.79,7.72,5.5205,37.5655,307511
+PrevOutcome_x_ExternalScore,Refused Only,Medium-High (0.30-0.50),216,29,13.43,5.36,9.5132,18.6168,307511
+PrevOutcome_x_ExternalScore,Mixed Approved+Refused,Medium-High (0.30-0.50),38624,4791,12.4,4.33,12.0792,12.7367,307511
+PrevOutcome_x_ExternalScore,Approved Only,Missing Score,85,9,10.59,2.52,5.6712,18.9135,307511
+PrevOutcome_x_ExternalScore,Approved Only,Medium-High (0.30-0.50),61174,5916,9.67,1.6,9.4391,9.9075,307511
+PrevOutcome_x_ExternalScore,No Prior Apps,Medium-High (0.30-0.50),4983,425,8.53,0.46,7.7851,9.3368,307511
+PrevOutcome_x_ExternalScore,Refused Only,Medium-Low (0.50-0.65),231,18,7.79,-0.28,4.9855,11.9797,307511
+PrevOutcome_x_ExternalScore,Canceled/Unused Only,Medium-High (0.30-0.50),109,7,6.42,-1.65,3.1454,12.6657,307511
+PrevOutcome_x_ExternalScore,Mixed Approved+Refused,Medium-Low (0.50-0.65),35590,1963,5.52,-2.55,5.2832,5.7576,307511
+PrevOutcome_x_ExternalScore,Approved Only,Medium-Low (0.50-0.65),73256,3193,4.36,-3.71,4.2132,4.5089,307511
+PrevOutcome_x_ExternalScore,Refused Only,Low Risk (0.65+),104,4,3.85,-4.22,1.5057,9.4748,307511
+PrevOutcome_x_ExternalScore,No Prior Apps,Medium-Low (0.50-0.65),6113,215,3.52,-4.55,3.0837,4.0088,307511
+PrevOutcome_x_ExternalScore,Canceled/Unused Only,Medium-Low (0.50-0.65),172,6,3.49,-4.58,1.6084,7.4006,307511
+PrevOutcome_x_ExternalScore,Mixed Approved+Refused,Low Risk (0.65+),13819,444,3.21,-4.86,2.9317,3.5202,307511
+PrevOutcome_x_ExternalScore,No Prior Apps,Missing Score,68,2,2.94,-5.13,0.8103,10.1046,307511
+PrevOutcome_x_ExternalScore,Approved Only,Low Risk (0.65+),39233,875,2.23,-5.84,2.0888,2.3811,307511
+PrevOutcome_x_ExternalScore,No Prior Apps,Low Risk (0.65+),3950,57,1.44,-6.63,1.1155,1.8649,307511
+PrevOutcome_x_ExternalScore,Canceled/Unused Only,Low Risk (0.65+),86,1,1.16,-6.91,0.2056,6.2964,307511

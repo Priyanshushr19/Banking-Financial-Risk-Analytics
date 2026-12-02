@@ -1,0 +1,5 @@
+table_name,target_value,record_count,percentage_of_total,percentage_of_non_missing,majority_to_minority_ratio,official_description
+application_train.csv,0 (Non-Default / Repaid),282686,91.9271,91.9271,11.3872,"Target variable (1 - client with payment difficulties: he/she had late payment more than X days on at least one of the first Y installments of the loan in our sample, 0 - all other cases)"
+application_train.csv,1 (Default / Payment Difficulties),24825,8.0729,8.0729,1.0,"Target variable (1 - client with payment difficulties: he/she had late payment more than X days on at least one of the first Y installments of the loan in our sample, 0 - all other cases)"
+application_train.csv,MISSING (NULL),0,0.0,0.0,,"Target variable (1 - client with payment difficulties: he/she had late payment more than X days on at least one of the first Y installments of the loan in our sample, 0 - all other cases)"
+application_train.csv,TOTAL,307511,100.0,100.0,11.3872,"Target variable (1 - client with payment difficulties: he/she had late payment more than X days on at least one of the first Y installments of the loan in our sample, 0 - all other cases)"

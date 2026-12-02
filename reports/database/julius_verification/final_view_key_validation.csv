@@ -1,0 +1,11 @@
+check_scope,target_object,total_rows,distinct_sk_id_curr,null_sk_id_curr,duplicate_sk_id_curr_count,duplicate_key_groups,is_unique_and_non_null,rows_multiplied,query_ms,status
+Single View Key Validation,vw_application_risk_overview,307511,307511,0,0,0,True,0,35.28,PASS
+Single View Key Validation,vw_borrower_credit_profile,307511,307511,0,0,0,True,0,140.92,PASS
+Single View Key Validation,vw_repayment_behavior,307511,307511,0,0,0,True,0,76.84,PASS
+Single View Key Validation,vw_credit_exposure,307511,307511,0,0,0,True,0,85.94,PASS
+Single View Key Validation,vw_borrower_risk_segments,307511,307511,0,0,0,True,0,83.26,PASS
+Pairwise LEFT JOIN,vw_application_risk_overview LEFT JOIN vw_borrower_credit_profile,307511,307511,0,0,0,True,0,111.67,PASS
+Pairwise LEFT JOIN,vw_application_risk_overview LEFT JOIN vw_repayment_behavior,307511,307511,0,0,0,True,0,61.1,PASS
+Pairwise LEFT JOIN,vw_application_risk_overview LEFT JOIN vw_credit_exposure,307511,307511,0,0,0,True,0,77.62,PASS
+Pairwise LEFT JOIN,vw_application_risk_overview LEFT JOIN vw_borrower_risk_segments,307511,307511,0,0,0,True,0,66.34,PASS
+Full 5-View Combined LEFT JOIN,vw_application_risk_overview LEFT JOIN ALL 4 secondary views,307511,307511,0,0,0,True,0,229.41,PASS

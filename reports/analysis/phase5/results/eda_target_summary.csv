@@ -1,0 +1,10 @@
+metric,count,pct,wilson_95ci_low_pct,wilson_95ci_high_pct
+Total Applications (SK_ID_CURR),307511.0,100.0,,
+TARGET = 0 (No Payment Difficulties),282686.0,91.9271,,
+TARGET = 1 (Payment Difficulties),24825.0,8.0729,7.9771,8.1697
+TARGET Missing (NULL),0.0,0.0,,
+Class Imbalance Ratio (0 : 1),11.3872,,,
+CODE_GENDER NULL (ex-XNA),4.0,0.0013,,
+ORGANIZATION_TYPE NULL (ex-XNA),55374.0,18.0072,,
+OCCUPATION_TYPE NULL,96391.0,31.3455,,
+FLAG_DAYS_EMPLOYED_ANOMALY = 1 (ex-365243),55374.0,18.0072,,

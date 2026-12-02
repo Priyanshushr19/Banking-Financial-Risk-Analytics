@@ -1,0 +1,7 @@
+family_status,applicant_count,share_of_applicants_pct,default_count,default_rate_pct,diff_from_baseline_pp
+Civil marriage,29775,9.6826,2961.0,9.94,1.87
+Single / not married,45444,14.778,4457.0,9.81,1.73
+Separated,19770,6.429,1620.0,8.19,0.12
+Married,196432,63.878,14850.0,7.56,-0.51
+Widow,16088,5.2317,937.0,5.82,-2.25
+Unknown,2,0.0007,0.0,0.0,-8.07

@@ -1,0 +1,11 @@
+analysis_axis,segment,applicant_count,share_pct,default_count,default_rate_pct,diff_from_baseline_pp
+OUTCOME_PROFILE,Prior Refused (Zero Approvals),599,0.19,65.0,10.85,2.78
+OUTCOME_PROFILE,Mixed (Prior Approved + Refused),99695,32.42,10287.0,10.32,2.25
+OUTCOME_PROFILE,Prior Approved (Zero Refusals),190370,61.91,13472.0,7.08,-1.0
+OUTCOME_PROFILE,No Previous Home Credit Application,16454,5.35,980.0,5.96,-2.12
+OUTCOME_PROFILE,Canceled / Unused Offer Only,393,0.13,21.0,5.34,-2.73
+VOLUME_BAND,7+ Prior Apps,72078,23.44,6456.0,8.96,0.88
+VOLUME_BAND,1 Prior App,52533,17.08,4400.0,8.38,0.3
+VOLUME_BAND,2-3 Prior Apps,85813,27.91,6725.0,7.84,-0.24
+VOLUME_BAND,4-6 Prior Apps,80633,26.22,6264.0,7.77,-0.3
+VOLUME_BAND,0 Prior Apps,16454,5.35,980.0,5.96,-2.12

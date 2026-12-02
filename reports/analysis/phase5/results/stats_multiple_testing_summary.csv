@@ -1,0 +1,32 @@
+test_family,feature,sample_size,effect_size_metric,effect_size_value,practical_effect_label,raw_p_value,bh_adjusted_p_value,significant_at_fdr_0_05
+Categorical (Chi-square),NAME_CONTRACT_TYPE,307511,Cramer's V,0.030896,Small (0.03-0.10),8.432004662710373e-66,1.0891339356000899e-65,True
+Categorical (Chi-square),CODE_GENDER,307511,Cramer's V,0.054721,Small (0.03-0.10),1.1290217848908289e-200,1.944426407311983e-200,True
+Categorical (Chi-square),NAME_INCOME_TYPE,307511,Cramer's V,0.063845,Small (0.03-0.10),1.9281456056861122e-266,4.269465269733534e-266,True
+Categorical (Chi-square),NAME_EDUCATION_TYPE,307511,Cramer's V,0.057571,Small (0.03-0.10),2.4476812052198174e-219,4.46341866834202e-219,True
+Categorical (Chi-square),NAME_FAMILY_STATUS,307511,Cramer's V,0.040512,Small (0.03-0.10),7.744841561414037e-107,1.143286135256358e-106,True
+Categorical (Chi-square),NAME_HOUSING_TYPE,307511,Cramer's V,0.036981,Small (0.03-0.10),1.0990890032617707e-88,1.5487163227779496e-88,True
+Categorical (Chi-square),OCCUPATION_TYPE,307511,Cramer's V,0.080142,Small (0.03-0.10),0.0,0.0,True
+Categorical (Chi-square),ORGANIZATION_TYPE,307511,Cramer's V,0.07234,Small (0.03-0.10),5.224541090299579e-299,1.3496731149940578e-298,True
+Categorical (Chi-square),external_score_band,307511,Cramer's V,0.215337,Moderate (0.10-0.25),0.0,0.0,True
+Categorical (Chi-square),bureau_leverage_band,307511,Cramer's V,0.086431,Small (0.03-0.10),0.0,0.0,True
+Categorical (Chi-square),repayment_behavior_tier,307511,Cramer's V,0.064679,Small (0.03-0.10),2.9178892039749563e-277,6.958043486401818e-277,True
+Categorical (Chi-square),income_tier,307511,Cramer's V,0.025256,Negligible (<0.03),2.8534598439705543e-42,3.5382902065234874e-42,True
+Categorical (Chi-square),prior_outcome_profile,307511,Cramer's V,0.058197,Small (0.03-0.10),3.6140296622825874e-224,7.002182470672513e-224,True
+Numerical (Mann-Whitney U),EXT_SOURCE_MEAN,307339,Rank-Biserial r,-0.433069,Large (>=0.30),0.0,0.0,True
+Numerical (Mann-Whitney U),EXT_SOURCE_1,134133,Rank-Biserial r,-0.331362,Large (>=0.30),0.0,0.0,True
+Numerical (Mann-Whitney U),EXT_SOURCE_2,306851,Rank-Biserial r,-0.31224,Large (>=0.30),0.0,0.0,True
+Numerical (Mann-Whitney U),EXT_SOURCE_3,246546,Rank-Biserial r,-0.3588,Large (>=0.30),0.0,0.0,True
+Numerical (Mann-Whitney U),AGE_YEARS,307511,Rank-Biserial r,-0.166005,Moderate (0.15-0.30),0.0,0.0,True
+Numerical (Mann-Whitney U),EMPLOYMENT_YEARS,252137,Rank-Biserial r,-0.164777,Moderate (0.15-0.30),0.0,0.0,True
+Numerical (Mann-Whitney U),AMT_INCOME_TOTAL,307511,Rank-Biserial r,-0.038277,Negligible (|r|<0.05),1.0249198609664953e-23,1.176759840368939e-23,True
+Numerical (Mann-Whitney U),AMT_CREDIT,307511,Rank-Biserial r,-0.037165,Negligible (|r|<0.05),2.36018881652632e-22,2.6130661897255687e-22,True
+Numerical (Mann-Whitney U),AMT_ANNUITY,307499,Rank-Biserial r,-0.000155,Negligible (|r|<0.05),0.9675618300626294,0.9675618300626294,False
+Numerical (Mann-Whitney U),CREDIT_TO_INCOME_RATIO,307511,Rank-Biserial r,-0.00381,Negligible (|r|<0.05),0.31877795498276484,0.3294038868155237,False
+Numerical (Mann-Whitney U),ANNUITY_TO_INCOME_RATIO,307499,Rank-Biserial r,0.039062,Negligible (|r|<0.05),1.6019920560579916e-24,1.910067451453759e-24,True
+Numerical (Mann-Whitney U),bureau_active_debt_to_credit_ratio,202899,Rank-Biserial r,0.20803,Moderate (0.15-0.30),0.0,0.0,True
+Numerical (Mann-Whitney U),bureau_active_credits,263475,Rank-Biserial r,0.120712,Small (0.05-0.15),1.4783117311836542e-188,2.4119822982470146e-188,True
+Numerical (Mann-Whitney U),cc_avg_utilization,86036,Rank-Biserial r,0.25742,Moderate (0.15-0.30),2.2862394372880446e-304,6.443038414175398e-304,True
+Numerical (Mann-Whitney U),late_payment_rate,291631,Rank-Biserial r,0.128592,Small (0.05-0.15),1.315334244373162e-265,2.718357438371201e-265,True
+Numerical (Mann-Whitney U),avg_days_late_when_late,154935,Rank-Biserial r,0.040874,Negligible (|r|<0.05),3.9353337829621175e-16,4.206736112821574e-16,True
+Numerical (Mann-Whitney U),avg_payment_timing_offset_days,291631,Rank-Biserial r,0.108857,Small (0.05-0.15),1.739879775247252e-171,2.6968136516332403e-171,True
+Numerical (Mann-Whitney U),pos_delinquency_rate,289444,Rank-Biserial r,0.05202,Small (0.05-0.15),4.2210582671725965e-84,5.689252447058717e-84,True

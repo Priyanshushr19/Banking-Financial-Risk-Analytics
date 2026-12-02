@@ -1,0 +1,23 @@
+parent_table,child_table,join_key,parent_distinct_keys,parent_is_unique,child_distinct_keys,child_is_unique,matched_distinct_keys,parent_coverage_pct,child_coverage_pct,child_orphan_keys,inferred_cardinality,notes
+application_train.csv,application_test.csv,SK_ID_CURR,307511,True,48744,True,0,0.0,0.0,48744,Disjoint (0 overlap),Check train/test ID overlap
+application_train.csv,sample_submission.csv,SK_ID_CURR,307511,True,48744,True,0,0.0,0.0,48744,Disjoint (0 overlap),Check train vs submission IDs
+application_test.csv,sample_submission.csv,SK_ID_CURR,48744,True,48744,True,48744,100.0,100.0,0,1:1,Verify test vs submission 1:1 alignment
+application_train.csv,bureau.csv,SK_ID_CURR,307511,True,305811,False,263491,85.6851,86.1614,42320,1:N,Train applicants with credit bureau history
+application_test.csv,bureau.csv,SK_ID_CURR,48744,True,305811,False,42320,86.8209,13.8386,263491,1:N,Test applicants with credit bureau history
+application_train.csv,previous_application.csv,SK_ID_CURR,307511,True,338857,False,291057,94.6493,85.8938,47800,1:N,Train applicants with prior Home Credit apps
+application_test.csv,previous_application.csv,SK_ID_CURR,48744,True,338857,False,47800,98.0634,14.1062,291057,1:N,Test applicants with prior Home Credit apps
+application_train.csv,POS_CASH_balance.csv,SK_ID_CURR,307511,True,337252,False,289444,94.1248,85.8243,47808,1:N,Train applicants with POS cash balances
+application_test.csv,POS_CASH_balance.csv,SK_ID_CURR,48744,True,337252,False,47808,98.0798,14.1757,289444,1:N,Test applicants with POS cash balances
+application_train.csv,credit_card_balance.csv,SK_ID_CURR,307511,True,103558,False,86905,28.2608,83.9192,16653,1:N,Train applicants with credit card balances
+application_test.csv,credit_card_balance.csv,SK_ID_CURR,48744,True,103558,False,16653,34.1642,16.0808,86905,1:N,Test applicants with credit card balances
+application_train.csv,installments_payments.csv,SK_ID_CURR,307511,True,339587,False,291643,94.8399,85.8817,47944,1:N,Train applicants with installment payments
+application_test.csv,installments_payments.csv,SK_ID_CURR,48744,True,339587,False,47944,98.3588,14.1183,291643,1:N,Test applicants with installment payments
+bureau.csv,bureau_balance.csv,SK_ID_BUREAU,1716428,True,817395,False,774354,45.1143,94.7344,43041,1:N,Bureau credits to monthly bureau balances
+previous_application.csv,POS_CASH_balance.csv,SK_ID_PREV,1670214,True,936325,False,898903,53.8196,96.0033,37422,1:N,Previous loans to POS cash monthly history
+previous_application.csv,credit_card_balance.csv,SK_ID_PREV,1670214,True,104307,False,92935,5.5643,89.0976,11372,1:N,Previous loans to credit card monthly history
+previous_application.csv,installments_payments.csv,SK_ID_PREV,1670214,True,997752,False,958905,57.4121,96.1065,38847,1:N,Previous loans to installment payment history
+application_train+test (combined),bureau.csv,SK_ID_CURR,356255,True,305811,False,305811,85.8405,100.0,0,1:N,Combined train+test applicant coverage in child table
+application_train+test (combined),previous_application.csv,SK_ID_CURR,356255,True,338857,False,338857,95.1164,100.0,0,1:N,Combined train+test applicant coverage in child table
+application_train+test (combined),POS_CASH_balance.csv,SK_ID_CURR,356255,True,337252,False,337252,94.6659,100.0,0,1:N,Combined train+test applicant coverage in child table
+application_train+test (combined),credit_card_balance.csv,SK_ID_CURR,356255,True,103558,False,103558,29.0685,100.0,0,1:N,Combined train+test applicant coverage in child table
+application_train+test (combined),installments_payments.csv,SK_ID_CURR,356255,True,339587,False,339587,95.3213,100.0,0,1:N,Combined train+test applicant coverage in child table

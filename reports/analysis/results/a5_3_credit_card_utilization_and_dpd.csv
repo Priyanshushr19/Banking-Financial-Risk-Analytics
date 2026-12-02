@@ -1,0 +1,9 @@
+cc_util_band,applicant_count,share_of_portfolio_pct,default_count,default_rate_pct,diff_from_baseline_pp,avg_cc_delinquent_months_pct,avg_max_cc_dpd
+Over-Limit Utilization (>100%),1004,0.33,256.0,25.5,17.43,2.63,10.89
+Negative Balance / Credit (<0%),28,0.01,4.0,14.29,6.21,0.0,0.0
+High Utilization (60-100%),20074,6.53,2814.0,14.02,5.95,2.6,3.43
+Cardholder - No Valid Positive Limit,869,0.28,103.0,11.85,3.78,2.41,5.85
+Moderate Utilization (30-60%),18824,6.12,1666.0,8.85,0.78,3.04,16.98
+No Credit Card History,220606,71.74,17291.0,7.84,-0.23,,
+Low Utilization (10-30%),12556,4.08,868.0,6.91,-1.16,4.03,66.5
+Very Low Utilization (0-10%),33550,10.91,1823.0,5.43,-2.64,0.47,6.97

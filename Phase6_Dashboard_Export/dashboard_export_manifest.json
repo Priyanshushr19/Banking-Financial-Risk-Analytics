@@ -1,0 +1,172 @@
+{
+  "manifest_version": "1.0.0",
+  "export_timestamp_utc": "2026-11-29T09:03:58.346721+00:00",
+  "duckdb_version": "2.0.1",
+  "source_database": {
+    "path": "data/database/credit_risk.duckdb",
+    "size_bytes": 385101824,
+    "sha256": "8632a5a485b311dcf0708766fc6ba277426b971b46aa841dd5f1f76fee1902a6",
+    "read_only_verified_unchanged": true
+  },
+  "source_raw_installments": {
+    "path": "../home-credit-default-risk/installments_payments.csv",
+    "size_bytes": 723118349,
+    "used_for": "Step 3E obligation-level early_installment_count, on_time_installment_count, timing_eligible_installment_count"
+  },
+  "primary_keys": {
+    "dashboard_applicants.parquet": [
+      "SK_ID_CURR"
+    ],
+    "dashboard_bureau_credit_types.parquet": [
+      "SK_ID_CURR",
+      "CREDIT_TYPE"
+    ]
+  },
+  "files": [
+    {
+      "filename": "dashboard_applicants.parquet",
+      "relative_path": "Phase6_Dashboard_Export/dashboard_applicants.parquet",
+      "size_bytes": 28495921,
+      "size_mb": 27.1758,
+      "sha256": "89dbd2eb6f927e39145867d369fb05221c98abbc58fe29b0e97c6a8ff8ce3e7d",
+      "rows": 307511,
+      "columns": 85,
+      "primary_key": "SK_ID_CURR",
+      "compression": "ZSTD"
+    },
+    {
+      "filename": "dashboard_bureau_credit_types.parquet",
+      "relative_path": "Phase6_Dashboard_Export/dashboard_bureau_credit_types.parquet",
+      "size_bytes": 4488886,
+      "size_mb": 4.2809,
+      "sha256": "001fffd4380f9ed9521cc26a7e42cb51d18f05ccc9597beaebb64c0edf3e57b4",
+      "rows": 459183,
+      "columns": 12,
+      "composite_key": [
+        "SK_ID_CURR",
+        "CREDIT_TYPE"
+      ],
+      "compression": "ZSTD"
+    },
+    {
+      "filename": "dashboard_data_dictionary.csv",
+      "relative_path": "Phase6_Dashboard_Export/dashboard_data_dictionary.csv",
+      "size_bytes": 26829,
+      "size_mb": 0.0256,
+      "sha256": "6059dc0872903b8a13238a101cf81ae2ac65d983aa75bcdd06f4cd7e0237900e"
+    },
+    {
+      "filename": "dashboard_segment_definitions.json",
+      "relative_path": "Phase6_Dashboard_Export/dashboard_segment_definitions.json",
+      "size_bytes": 12973,
+      "size_mb": 0.0124,
+      "sha256": "a43c6ec1b966da6e5f44850bba442f246e673cd31ed25c59578068c5e5f9f8fd"
+    },
+    {
+      "filename": "dashboard_export_validation.csv",
+      "relative_path": "Phase6_Dashboard_Export/dashboard_export_validation.csv",
+      "size_bytes": 5485,
+      "size_mb": 0.0052,
+      "sha256": "40b2f26493da261ab1dcd5a49c6f34c089f7a5d17f8a38a41f64106f011bd479"
+    },
+    {
+      "filename": "export_dashboard_data.py",
+      "relative_path": "Phase6_Dashboard_Export/export_dashboard_data.py",
+      "size_bytes": 99370,
+      "size_mb": 0.0948,
+      "sha256": "d69f76e6bcd708882647c4a34d211c5c7e0bd5b0062b4d9c2bde5f04d3a48890"
+    },
+    {
+      "filename": "README.md",
+      "relative_path": "Phase6_Dashboard_Export/README.md",
+      "size_bytes": 3957,
+      "size_mb": 0.0038,
+      "sha256": "b8ed4838ae61b04db923b886b531c980c6d391faae8e9508f4c47f1a77c1977d"
+    }
+  ],
+  "validation_summary": {
+    "kpis": {
+      "total_applicants": 307511,
+      "distinct_applicants": 307511,
+      "target_1": 24825,
+      "target_0": 282686,
+      "null_keys": 0,
+      "dup_keys": 0,
+      "target_rate_pct": 8.0729,
+      "total_requested_credit": 184207084195.5,
+      "non_null_ext_score_mean": 307339,
+      "missing_ext_score_mean": 172,
+      "installment_history_applicants": 291643,
+      "pos_history_applicants": 289444,
+      "credit_card_history_applicants": 86905,
+      "active_bureau_borrowers": 217097,
+      "valid_active_bureau_ratio": 202899,
+      "no_strict_pre_app_bureau_history": 44036,
+      "no_previous_app_history": 16454
+    },
+    "matrices": {
+      "ExternalScore_x_Repayment": {
+        "eligible_population": 307511,
+        "cells": 25,
+        "max_count_diff": 0,
+        "max_default_diff": 0,
+        "max_rate_diff_pp": 0.0,
+        "status": "PASS"
+      },
+      "BureauLeverage_x_ActiveCount": {
+        "eligible_population": 217097,
+        "cells": 20,
+        "max_count_diff": 0,
+        "max_default_diff": 0,
+        "max_rate_diff_pp": 0.0,
+        "status": "PASS"
+      },
+      "CCUtil_x_InstallmentTier": {
+        "eligible_population": 86905,
+        "cells": 24,
+        "max_count_diff": 0,
+        "max_default_diff": 0,
+        "max_rate_diff_pp": 0.0,
+        "status": "PASS"
+      },
+      "Income_x_Affordability": {
+        "eligible_population": 307511,
+        "cells": 16,
+        "max_count_diff": 0,
+        "max_default_diff": 0,
+        "max_rate_diff_pp": 0.0,
+        "status": "PASS"
+      },
+      "PrevOutcome_x_ExternalScore": {
+        "eligible_population": 307511,
+        "cells": 23,
+        "max_count_diff": 0,
+        "max_default_diff": 0,
+        "max_rate_diff_pp": 0.0,
+        "status": "PASS"
+      }
+    },
+    "step3e_totals": {
+      "installment_applicants": 291643,
+      "early_installment_count": 7405789,
+      "on_time_installment_count": 2661158,
+      "late_installment_count": 954476,
+      "timing_eligible_installment_count": 11021423
+    },
+    "checks_total": 51,
+    "checks_passed": 51,
+    "checks_failed": 0
+  },
+  "missing_optional_features": [],
+  "known_limitations": [
+    "Covers the 307,511 labeled Home Credit training applications only (unlabeled application_test rows are excluded).",
+    "external_score_decile uses Phase 4 NTILE(10) OVER (ORDER BY EXT_SOURCE_MEAN ASC, SK_ID_CURR ASC) across 307,339 scored rows; boundary score ties at decile splits 4|5, 6|7, 7|8, and 9|10 cause a 1-2 row shift relative to Phase 5 pd.qcut(10) while preserving identical default counts.",
+    "172 applicants have zero non-null EXT_SOURCE_* scores and preserve NULL external_score_decile.",
+    "15,868 applicants lack historical installment records (timing and rate columns preserved as NULL, distinct from 0).",
+    "869 credit card holders lack valid positive credit limits (cc_avg_utilization preserved as NULL).",
+    "14,198 active external bureau borrowers have incomplete active debt/credit denominators (bureau_active_debt_to_credit_ratio preserved as NULL).",
+    "dashboard_bureau_credit_types.parquet has (SK_ID_CURR, CREDIT_TYPE) grain and must be filtered to one CREDIT_TYPE or pre-aggregated before joining to dashboard_applicants.parquet.",
+    "installment_behavior_tier is identical to repayment_behavior_tier across all 307,511 rows and is documented as an alias rather than stored as a duplicate column.",
+    "Tests executed are automated data-layer SQL/Parquet checks only; browser UI interactions were not tested."
+  ]
+}

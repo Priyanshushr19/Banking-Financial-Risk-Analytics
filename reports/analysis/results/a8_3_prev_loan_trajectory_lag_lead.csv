@@ -1,0 +1,15 @@
+decision_trajectory,applicant_count,share_of_returning_multi_pct,default_count,current_default_rate_pct,avg_days_between_last_two_apps
+Refused -> Refused,11320,4.76,1663.0,14.69,56.2
+Refused -> Unused offer,680,0.29,88.0,12.94,331.9
+Canceled -> Refused,7726,3.25,892.0,11.55,15.9
+Approved -> Refused,12914,5.43,1464.0,11.34,222.7
+Refused -> Canceled,11005,4.63,1235.0,11.22,112.4
+Refused -> Approved,13432,5.65,1266.0,9.43,349.1
+Unused offer -> Canceled,577,0.24,54.0,9.36,375.8
+Canceled -> Canceled,24838,10.44,2111.0,8.5,55.2
+Canceled -> Approved,18048,7.59,1437.0,7.96,35.9
+Approved -> Unused offer,3775,1.59,299.0,7.92,566.1
+Unused offer -> Unused offer,564,0.24,43.0,7.62,195.4
+Approved -> Canceled,38629,16.24,2731.0,7.07,274.5
+Unused offer -> Approved,2417,1.02,167.0,6.91,367.8
+Approved -> Approved,91929,38.65,5925.0,6.45,517.1

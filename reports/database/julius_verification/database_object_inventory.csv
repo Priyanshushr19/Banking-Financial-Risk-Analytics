@@ -1,0 +1,13 @@
+object_name,expected_type,actual_type,exists,accessible,column_count,status,notes
+fact_applications,BASE TABLE,BASE TABLE,True,True,133,PASS,Verified via information_schema & live SELECT
+fact_bureau_accounts,BASE TABLE,BASE TABLE,True,True,29,PASS,Verified via information_schema & live SELECT
+fact_previous_applications,BASE TABLE,BASE TABLE,True,True,44,PASS,Verified via information_schema & live SELECT
+agg_bureau_behavior,BASE TABLE,BASE TABLE,True,True,26,PASS,Verified via information_schema & live SELECT
+agg_installment_behavior,BASE TABLE,BASE TABLE,True,True,24,PASS,Verified via information_schema & live SELECT
+agg_pos_behavior,BASE TABLE,BASE TABLE,True,True,16,PASS,Verified via information_schema & live SELECT
+agg_credit_card_behavior,BASE TABLE,BASE TABLE,True,True,21,PASS,Verified via information_schema & live SELECT
+vw_application_risk_overview,VIEW,VIEW,True,True,37,PASS,Verified via information_schema & live SELECT
+vw_borrower_credit_profile,VIEW,VIEW,True,True,40,PASS,Verified via information_schema & live SELECT
+vw_repayment_behavior,VIEW,VIEW,True,True,42,PASS,Verified via information_schema & live SELECT
+vw_credit_exposure,VIEW,VIEW,True,True,29,PASS,Verified via information_schema & live SELECT
+vw_borrower_risk_segments,VIEW,VIEW,True,True,17,PASS,Verified via information_schema & live SELECT

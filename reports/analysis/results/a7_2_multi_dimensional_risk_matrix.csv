@@ -1,0 +1,26 @@
+external_score_band,repayment_behavior_tier,applicant_count,share_of_total_pct,default_count,default_rate_pct,diff_from_baseline_pp
+High Risk (<0.30),Severe / Unpaid Delinquency,1047,0.34,291.0,27.79,19.72
+High Risk (<0.30),Moderate Late History,9081,2.95,2394.0,26.36,18.29
+High Risk (<0.30),Minor Late History,5674,1.85,1243.0,21.91,13.83
+High Risk (<0.30),Clean On-Time History,12629,4.11,2675.0,21.18,13.11
+High Risk (<0.30),No Internal Repayment History,1248,0.41,264.0,21.15,13.08
+Missing External Score,Moderate Late History,23,0.01,4.0,17.39,9.32
+Medium-High (0.30-0.50),Severe / Unpaid Delinquency,3408,1.11,469.0,13.76,5.69
+Medium-High (0.30-0.50),Moderate Late History,29971,9.75,3897.0,13.0,4.93
+Missing External Score,Clean On-Time History,57,0.02,7.0,12.28,4.21
+Medium-High (0.30-0.50),Minor Late History,23049,7.5,2391.0,10.37,2.3
+Medium-High (0.30-0.50),Clean On-Time History,43897,14.27,4024.0,9.17,1.09
+Medium-High (0.30-0.50),No Internal Repayment History,4781,1.55,387.0,8.09,0.02
+Medium-Low (0.50-0.65),Severe / Unpaid Delinquency,3616,1.18,243.0,6.72,-1.35
+Medium-Low (0.50-0.65),Moderate Late History,28300,9.2,1768.0,6.25,-1.83
+Medium-Low (0.50-0.65),Minor Late History,25961,8.44,1191.0,4.59,-3.49
+Missing External Score,Minor Late History,23,0.01,1.0,4.35,-3.73
+Medium-Low (0.50-0.65),Clean On-Time History,51766,16.83,2000.0,3.86,-4.21
+Low Risk (0.65+),Severe / Unpaid Delinquency,1575,0.51,58.0,3.68,-4.39
+Low Risk (0.65+),Moderate Late History,11761,3.82,425.0,3.61,-4.46
+Medium-Low (0.50-0.65),No Internal Repayment History,5719,1.86,193.0,3.37,-4.7
+Missing External Score,No Internal Repayment History,68,0.02,2.0,2.94,-5.13
+Low Risk (0.65+),Minor Late History,12518,4.07,307.0,2.45,-5.62
+Low Risk (0.65+),Clean On-Time History,27719,9.01,546.0,1.97,-6.1
+Low Risk (0.65+),No Internal Repayment History,3619,1.18,45.0,1.24,-6.83
+Missing External Score,Severe / Unpaid Delinquency,1,0.0,0.0,0.0,-8.07

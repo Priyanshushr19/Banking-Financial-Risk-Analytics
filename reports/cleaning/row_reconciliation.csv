@@ -1,0 +1,8 @@
+source_table,output_table,raw_rows,processed_rows,rows_excluded,exclusion_reason,distinct_sk_id_curr,primary_key_unique
+application_train.csv,application_clean.parquet,307511,307511,0,None (100% of training records retained),307511,True
+bureau.csv,bureau_clean.parquet,1716428,1465325,251103,Excluded rows belonging solely to unlabeled application_test.csv SK_ID_CURR values,263491,True
+previous_application.csv,previous_application_clean.parquet,1670214,1413701,256513,Excluded rows belonging solely to unlabeled application_test.csv SK_ID_CURR values,291057,True
+installments_payments.csv,installment_features.parquet,13605401,291643,2013809,"Excluded 2,013,809 test-only SK_ID_CURR rows; rolled 11,591,592 train rows -> 11,026,627 obligations -> 291,643 applicants (retained 1,019,371 unmatched SK_ID_PREV rows).",291643,True
+POS_CASH_balance.csv,pos_cash_features.parquet,10001358,289444,1457983,"Excluded 1,457,983 test-only SK_ID_CURR rows; aggregated 8,543,375 train rows -> 289,444 applicants (retained 291,621 unmatched SK_ID_PREV rows).",289444,True
+credit_card_balance.csv,credit_card_features.parquet,3840312,86905,612347,"Excluded 612,347 test-only SK_ID_CURR rows; aggregated 3,227,965 train rows -> 86,905 applicants (retained 872,972 unmatched SK_ID_PREV rows).",86905,True
+bureau_balance.csv (with bureau_clean.parquet),bureau_features.parquet,27299925,263475,12946191,"Excluded 3,120,184 orphan rows (43,041 orphan SK_ID_BUREAU), test-only loans, 345,425 contemporaneous MONTHS_BALANCE=0 rows, and 504 non-pre-app bureau rows (17 >0, 487 t=0).",263475,True

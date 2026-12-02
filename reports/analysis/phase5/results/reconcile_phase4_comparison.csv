@@ -1,0 +1,72 @@
+finding,segment,python_eligible_n,python_defaults,python_rate_pct,wilson_95ci_low_pct,wilson_95ci_high_pct,sql_n,sql_defaults,sql_rate_pct,count_diff,default_diff,discrepancy_note
+1_ExtScore_Deciles,Decile 1,30734,7048,22.93,22.4657,23.4056,30734,7048,22.93,0,0,Exact match
+1_ExtScore_Deciles,Decile 2,30734,4461,14.51,14.1255,14.9131,30734,4461,14.51,0,0,Exact match
+1_ExtScore_Deciles,Decile 3,30734,3228,10.5,10.1652,10.8507,30734,3228,10.5,0,0,Exact match
+1_ExtScore_Deciles,Decile 4,30735,2494,8.11,7.8145,8.4251,30734,2494,8.11,1,0,Minor boundary tie allocation difference between pd.qcut (groups identical scores) and SQL NTILE(10)
+1_ExtScore_Deciles,Decile 5,30733,1975,6.43,6.1576,6.706,30734,1975,6.43,-1,0,Minor boundary tie allocation difference between pd.qcut (groups identical scores) and SQL NTILE(10)
+1_ExtScore_Deciles,Decile 6,30733,1656,5.39,5.1414,5.6464,30734,1656,5.39,-1,0,Minor boundary tie allocation difference between pd.qcut (groups identical scores) and SQL NTILE(10)
+1_ExtScore_Deciles,Decile 7,30736,1277,4.15,3.9373,4.3836,30734,1277,4.16,2,0,Minor boundary tie allocation difference between pd.qcut (groups identical scores) and SQL NTILE(10)
+1_ExtScore_Deciles,Decile 8,30732,1148,3.74,3.5292,3.9534,30734,1148,3.74,-2,0,Minor boundary tie allocation difference between pd.qcut (groups identical scores) and SQL NTILE(10)
+1_ExtScore_Deciles,Decile 9,30736,897,2.92,2.736,3.1125,30734,897,2.92,2,0,Minor boundary tie allocation difference between pd.qcut (groups identical scores) and SQL NTILE(10)
+1_ExtScore_Deciles,Decile 10,30732,627,2.04,1.8881,2.2044,30733,627,2.04,-1,0,Minor boundary tie allocation difference between pd.qcut (groups identical scores) and SQL NTILE(10)
+2_CC_Utilization,Over-Limit Utilization (>100%),1004,256,25.5,22.8989,28.2839,1004,256,25.5,0,0,Exact match
+2_CC_Utilization,Negative Balance / Credit (<0%),28,4,14.29,5.699,31.4898,28,4,14.29,0,0,Exact match
+2_CC_Utilization,High Utilization (60-100%),20074,2814,14.02,13.5448,14.5053,20074,2814,14.02,0,0,Exact match
+2_CC_Utilization,Cardholder - No Valid Positive Limit,869,103,11.85,9.8697,14.1715,869,103,11.85,0,0,Exact match
+2_CC_Utilization,Moderate Utilization (30-60%),18824,1666,8.85,8.453,9.2646,18824,1666,8.85,0,0,Exact match
+2_CC_Utilization,No Credit Card History,220606,17291,7.84,7.7265,7.9508,220606,17291,7.84,0,0,Exact match
+2_CC_Utilization,Low Utilization (10-30%),12556,868,6.91,6.4824,7.37,12556,868,6.91,0,0,Exact match
+2_CC_Utilization,Very Low Utilization (0-10%),33550,1823,5.43,5.1962,5.6814,33550,1823,5.43,0,0,Exact match
+3_Installment_Behavior,Has Unpaid / Missing Obligations,1075,195,18.14,15.9508,20.5552,1075,195,18.14,0,0,Exact match
+3_Installment_Behavior,Has Partially Paid Obligations,2034,297,14.6,13.1339,16.2031,2034,297,14.6,0,0,Exact match
+3_Installment_Behavior,High Late Rate (25%+),32489,3933,12.11,11.7554,12.4648,32489,3933,12.11,0,0,Exact match
+3_Installment_Behavior,Moderate Late Rate (10-25%),48086,4704,9.78,9.5201,10.0512,48086,4704,9.78,0,0,Exact match
+3_Installment_Behavior,Low Late Rate (0-10%),71804,5516,7.68,7.4895,7.8791,71804,5516,7.68,0,0,Exact match
+3_Installment_Behavior,Always Paid On-Time or Early (0% Late),136155,9231,6.78,6.6475,6.9145,136155,9231,6.78,0,0,Exact match
+3_Installment_Behavior,No Installment History,15868,949,5.98,5.6222,6.3603,15868,949,5.98,0,0,Exact match
+4_Bureau_Active_Leverage,Over-Leveraged (>100%),5817,890,15.3,14.3978,16.248,5817,890,15.3,0,0,Exact match
+4_Bureau_Active_Leverage,No Bureau History,44036,4458,10.12,9.8453,10.4088,44036,4458,10.12,0,0,Exact match
+4_Bureau_Active_Leverage,High Active Leverage (60-100%),111074,11046,9.94,9.7701,10.1221,111074,11046,9.94,0,0,Exact match
+4_Bureau_Active_Leverage,Active Bureau Incomplete Data,14198,980,6.9,6.497,7.3311,14198,980,6.9,0,0,Exact match
+4_Bureau_Active_Leverage,Moderate Active Leverage (25-60%),48705,2918,5.99,5.7839,6.2054,48705,2918,5.99,0,0,Exact match
+4_Bureau_Active_Leverage,No Active Bureau Credits,46378,2622,5.65,5.447,5.8674,46378,2622,5.65,0,0,Exact match
+4_Bureau_Active_Leverage,Low Active Leverage (<25%),37303,1911,5.12,4.9038,5.3513,37303,1911,5.12,0,0,Exact match
+5_Prev_App_Trajectories,Refused -> Refused,11320,1663,14.69,14.0506,15.3549,11320,1663,14.69,0,0,Exact match
+5_Prev_App_Trajectories,Refused -> Unused offer,680,88,12.94,10.625,15.6737,680,88,12.94,0,0,Exact match
+5_Prev_App_Trajectories,Canceled -> Refused,7726,892,11.55,10.8519,12.2772,7726,892,11.55,0,0,Exact match
+5_Prev_App_Trajectories,Approved -> Refused,12914,1464,11.34,10.8012,11.8949,12914,1464,11.34,0,0,Exact match
+5_Prev_App_Trajectories,Refused -> Canceled,11005,1235,11.22,10.6459,11.8255,11005,1235,11.22,0,0,Exact match
+5_Prev_App_Trajectories,Refused -> Approved,13432,1266,9.43,8.9427,9.931,13432,1266,9.43,0,0,Exact match
+5_Prev_App_Trajectories,Unused offer -> Canceled,577,54,9.36,7.2437,12.0113,577,54,9.36,0,0,Exact match
+5_Prev_App_Trajectories,Canceled -> Canceled,24838,2111,8.5,8.1587,8.8523,24838,2111,8.5,0,0,Exact match
+5_Prev_App_Trajectories,Canceled -> Approved,18048,1437,7.96,7.576,8.366,18048,1437,7.96,0,0,Exact match
+5_Prev_App_Trajectories,Approved -> Unused offer,3775,299,7.92,7.1012,8.8254,3775,299,7.92,0,0,Exact match
+5_Prev_App_Trajectories,Unused offer -> Unused offer,564,43,7.62,5.7093,10.1123,564,43,7.62,0,0,Exact match
+5_Prev_App_Trajectories,Approved -> Canceled,38629,2731,7.07,6.8185,7.3297,38629,2731,7.07,0,0,Exact match
+5_Prev_App_Trajectories,Unused offer -> Approved,2417,167,6.91,5.9652,7.9904,2417,167,6.91,0,0,Exact match
+5_Prev_App_Trajectories,Approved -> Approved,91929,5925,6.45,6.2883,6.6058,91929,5925,6.45,0,0,Exact match
+6_Score_x_Repayment_Matrix,High Risk (<0.30) | Severe / Unpaid Delinquency,1047,291,27.79,25.1651,30.5847,1047,291,27.79,0,0,Exact match
+6_Score_x_Repayment_Matrix,High Risk (<0.30) | Moderate Late History,9081,2394,26.36,25.4667,27.2788,9081,2394,26.36,0,0,Exact match
+6_Score_x_Repayment_Matrix,High Risk (<0.30) | Minor Late History,5674,1243,21.91,20.8499,23.002,5674,1243,21.91,0,0,Exact match
+6_Score_x_Repayment_Matrix,High Risk (<0.30) | Clean On-Time History,12629,2675,21.18,20.4776,21.9027,12629,2675,21.18,0,0,Exact match
+6_Score_x_Repayment_Matrix,High Risk (<0.30) | No Internal Repayment History,1248,264,21.15,18.9783,23.5064,1248,264,21.15,0,0,Exact match
+6_Score_x_Repayment_Matrix,Missing External Score | Moderate Late History,23,4,17.39,6.9787,37.1376,23,4,17.39,0,0,Exact match
+6_Score_x_Repayment_Matrix,Medium-High (0.30-0.50) | Severe / Unpaid Delinquency,3408,469,13.76,12.6459,14.9592,3408,469,13.76,0,0,Exact match
+6_Score_x_Repayment_Matrix,Medium-High (0.30-0.50) | Moderate Late History,29971,3897,13.0,12.6265,13.3881,29971,3897,13.0,0,0,Exact match
+6_Score_x_Repayment_Matrix,Missing External Score | Clean On-Time History,57,7,12.28,6.0781,23.2464,57,7,12.28,0,0,Exact match
+6_Score_x_Repayment_Matrix,Medium-High (0.30-0.50) | Minor Late History,23049,2391,10.37,9.9865,10.7738,23049,2391,10.37,0,0,Exact match
+6_Score_x_Repayment_Matrix,Medium-High (0.30-0.50) | Clean On-Time History,43897,4024,9.17,8.9005,9.4404,43897,4024,9.17,0,0,Exact match
+6_Score_x_Repayment_Matrix,Medium-High (0.30-0.50) | No Internal Repayment History,4781,387,8.09,7.3546,8.9017,4781,387,8.09,0,0,Exact match
+6_Score_x_Repayment_Matrix,Medium-Low (0.50-0.65) | Severe / Unpaid Delinquency,3616,243,6.72,5.9492,7.583,3616,243,6.72,0,0,Exact match
+6_Score_x_Repayment_Matrix,Medium-Low (0.50-0.65) | Moderate Late History,28300,1768,6.25,5.9713,6.5353,28300,1768,6.25,0,0,Exact match
+6_Score_x_Repayment_Matrix,Medium-Low (0.50-0.65) | Minor Late History,25961,1191,4.59,4.3398,4.8489,25961,1191,4.59,0,0,Exact match
+6_Score_x_Repayment_Matrix,Missing External Score | Minor Late History,23,1,4.35,0.7717,20.9912,23,1,4.35,0,0,Exact match
+6_Score_x_Repayment_Matrix,Medium-Low (0.50-0.65) | Clean On-Time History,51766,2000,3.86,3.7009,4.033,51766,2000,3.86,0,0,Exact match
+6_Score_x_Repayment_Matrix,Low Risk (0.65+) | Severe / Unpaid Delinquency,1575,58,3.68,2.8594,4.731,1575,58,3.68,0,0,Exact match
+6_Score_x_Repayment_Matrix,Low Risk (0.65+) | Moderate Late History,11761,425,3.61,3.2912,3.9664,11761,425,3.61,0,0,Exact match
+6_Score_x_Repayment_Matrix,Medium-Low (0.50-0.65) | No Internal Repayment History,5719,193,3.37,2.9371,3.8749,5719,193,3.37,0,0,Exact match
+6_Score_x_Repayment_Matrix,Missing External Score | No Internal Repayment History,68,2,2.94,0.8103,10.1046,68,2,2.94,0,0,Exact match
+6_Score_x_Repayment_Matrix,Low Risk (0.65+) | Minor Late History,12518,307,2.45,2.1958,2.7384,12518,307,2.45,0,0,Exact match
+6_Score_x_Repayment_Matrix,Low Risk (0.65+) | Clean On-Time History,27719,546,1.97,1.8127,2.1401,27719,546,1.97,0,0,Exact match
+6_Score_x_Repayment_Matrix,Low Risk (0.65+) | No Internal Repayment History,3619,45,1.24,0.9306,1.6597,3619,45,1.24,0,0,Exact match
+6_Score_x_Repayment_Matrix,Missing External Score | Severe / Unpaid Delinquency,1,0,0.0,0.0,79.3451,1,0,0.0,0,0,Exact match

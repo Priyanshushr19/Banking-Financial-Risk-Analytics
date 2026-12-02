@@ -1,0 +1,8 @@
+installment_cohort,applicant_count,share_of_portfolio_pct,default_count,default_rate_pct,diff_from_baseline_pp,avg_late_rate_pct,mean_timing_offset_days,mean_days_late_when_late,mean_payment_to_scheduled_ratio
+Has Unpaid / Missing Obligations,1075,0.35,195.0,18.14,10.07,14.8,-4.71,22.13,0.9805
+Has Partially Paid Obligations,2034,0.66,297.0,14.6,6.53,19.26,-4.74,14.38,1.0096
+High Late Rate (25%+),32489,10.57,3933.0,12.11,4.03,41.16,0.84,13.9,1.0155
+Moderate Late Rate (10-25%),48086,15.64,4704.0,9.78,1.71,15.79,-6.18,14.42,1.0288
+Low Late Rate (0-10%),71804,23.35,5516.0,7.68,-0.39,4.91,-9.02,15.04,1.0378
+Always Paid On-Time or Early (0% Late),136155,44.28,9231.0,6.78,-1.29,0.0,-15.26,,1.0321
+No Installment History,15868,5.16,949.0,5.98,-2.09,,,,

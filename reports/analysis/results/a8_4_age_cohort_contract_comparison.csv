@@ -1,0 +1,11 @@
+contract_type,age_band,applicant_count,default_count,default_rate_pct,risk_rank_within_contract,median_income,median_credit,mean_ext_score
+Cash loans,Under 25,9015,1199.0,13.3,1,135000.0,423000.0,0.3715
+Cash loans,25-34,64986,7241.0,11.14,2,157500.0,490495.5,0.4522
+Cash loans,35-44,76260,6694.0,8.78,3,157500.0,579195.0,0.5128
+Cash loans,45-54,64164,4677.0,7.29,4,157500.0,612612.0,0.543
+Cash loans,55+,63807,3410.0,5.34,5,135000.0,521280.0,0.5478
+Revolving loans,Under 25,3198,301.0,9.41,1,112500.0,180000.0,0.3871
+Revolving loans,25-34,7408,480.0,6.48,2,135000.0,225000.0,0.4784
+Revolving loans,35-44,8035,392.0,4.88,3,135000.0,270000.0,0.5331
+Revolving loans,45-54,6005,270.0,4.5,4,135000.0,270000.0,0.5508
+Revolving loans,55+,4633,161.0,3.48,5,135000.0,270000.0,0.5575
